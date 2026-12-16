@@ -1,0 +1,58 @@
+---
+title: "NURSERY-001 Penyiapan media tanam dan polibag"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** NURSERY-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Sebelum mengisi polibag
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Tidak ada
+:::
+::::
+
+**Tujuan.** Menyiapkan satu media tanam standar tanpa kompos untuk semua bibit.
+
+**Ruang lingkup.** Keempat persemaian.
+
+## Sebelum mulai
+
+- Tanah lapisan atas, arang sekam kopi, ayakan, sekop, terpal dan ember takar sudah siap.
+
+## Langkah
+
+### Siapkan media tanam
+
+1. Ambil tanah lapisan atas dari 20 cm teratas, dari lokasi dengan vegetasi sehat, jauh dari jalan dan tempat sampah.
+
+2. Ayak tanah untuk membuang batu, akar dan gumpalan.
+
+3. Campur 2 ember tanah dengan 1 ember arang sekam kopi di atas terpal sampai warnanya merata.
+
+4. Bila campuran kering, percikkan air sampai lembap tetapi tidak menetes saat digenggam.
+
+5. Isi polibag dengan padat sampai 1–2 cm di bawah bibir polibag.
+
+6. Jangan menambahkan kompos, pupuk kandang, pupuk kimia atau pestisida.
+
+7. Simpan sisa media tertutup, tidak di atas tanah dan terlindung dari hujan.
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

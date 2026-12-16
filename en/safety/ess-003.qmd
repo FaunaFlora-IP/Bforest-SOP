@@ -1,0 +1,61 @@
+---
+title: "ESS-003 Waste and polybag management"
+lang: en
+---
+
+::: doc-line
+**Document No.:** ESS-003 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor and field supervisor
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Daily at the nursery; every delivery and planting day
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+None
+:::
+::::::
+
+**Objective.** Keep nurseries and planting sites free of plastic and other waste, and make sure every polybag sent to the field comes back.
+
+**Scope.** Nursery waste and polybags at planting sites.
+
+## Before you start
+
+- Labelled waste containers and collection sacks are available.
+
+## Steps
+
+### Stage 1 – Nursery waste
+
+1.  Provide separate containers for organic and inorganic waste at the nursery.
+2.  Collect damaged polybags, plastic packaging, bottles, raffia string and other plastic that cannot be reused, and put it in the inorganic waste container.
+3.  Put leaves, roots and other organic waste in the organic waste container, and bury it at the agreed location.
+4.  Cover or secure waste containers so that waste does not blow away.
+
+### Stage 2 – Polybags at the planting site
+
+5.  Take two sacks to the planting site: one for reusable polybags and one for damaged polybags.
+6.  Remove each polybag carefully before planting, and put it straight into a sack.
+7.  Never leave a polybag in a planting hole or anywhere in the restoration area.
+8.  Before leaving the site, walk the planted area and pick up any polybags or other waste left behind.
+9.  Take all used polybags back to the nursery.
+10. Clean and store reusable polybags for the next nursery cycle.
+11. Put damaged polybags in the inorganic waste container for recycling or disposal. Do not burn or bury plastic.
+
+## Revision and version history and description
+
+| Version | Date             | Description              |
+|---------|------------------|--------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP  |

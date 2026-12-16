@@ -1,0 +1,63 @@
+---
+title: "NURSERY-006 Seedling monitoring, stock and records"
+lang: en
+---
+
+::: doc-line
+**Document No.:** NURSERY-006 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor; nursery staff
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+At the end of every month, after all seedlings in the beds have been counted
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 02a (monthly dead seedlings)
+:::
+::::::
+
+**Objective.** Know the number of seedlings of each species at the nursery, and send only seedlings that are ready.
+
+**Scope.** Recording dead seedlings, the monthly count, and deciding which seedlings are ready.
+
+## Before you start
+
+- Last month's stock summary per species is available (calculated from Form 01 incoming, Form 02b outgoing and Form 02a dead/culled).
+
+## Steps
+
+### End of month: check and count every bed
+
+1.  Check every seedling: leaves (yellow, dead or dropped), stem (wounds, rot), roots (rot, waterlogged, coiling) and pests or disease. Write problems and actions taken on the end-of-month page of the logbook.
+2.  Count all live and dead seedlings of each species. Count the whole bed; do not estimate.
+3.  Fill in Form 02a once for the month: one row per species with the number Dead / Culled and the Count difference (+ if the count is more than the stock summary, − if less). Write the cause of death or reason for the difference under Remarks (*Keterangan*).
+4.  Dispose of dead seedlings.
+
+### Decide seedling readiness (logbook)
+
+5.  SIAP (ready): green leaves, woody stem, balanced crown, healthy roots, no pests.
+6.  TUNGGU (wait): slow growth, weak stem or roots, or pests present. Care for it and check again next month.
+7.  TOLAK (reject): cannot recover. Write it in the Dead / Culled column of Form 02a.
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Every species is counted every month, and Form 02a is filled in once a month for each nursery.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

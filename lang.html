@@ -1,0 +1,15 @@
+<script>
+// pages under en/ get the English navbar (generated menu names)
+document.addEventListener("DOMContentLoaded", function () {
+  if (document.documentElement.lang !== "en") return;
+  var names = {"ESS-001 Keselamatan kerja dan APD": "ESS-001 Occupational safety and PPE", "ESS-002 Pupuk alami": "ESS-002 Natural fertiliser", "ESS-003 Pengelolaan sampah dan polibag": "ESS-003 Waste and polybag management", "INFRA-001 Pembangunan persemaian dan pondok kerja": "INFRA-001 Building the nursery and work hut", "NURSERY-001 Penyiapan media tanam dan polibag": "NURSERY-001 Preparing growing media and polybags", "NURSERY-002 Pengadaan dan penerimaan bibit": "NURSERY-002 Procuring and receiving seedlings", "NURSERY-003 Penaburan benih di bedeng tabur": "NURSERY-003 Sowing seeds in seedbeds", "NURSERY-004 Pengambilan dan pemulihan bibit cabutan": "NURSERY-004 Collecting and recovering wildings", "NURSERY-005 Pemeliharaan dan pengerasan bibit": "NURSERY-005 Seedling maintenance and hardening", "NURSERY-006 Pemantauan bibit, stok dan pencatatan": "NURSERY-006 Seedling monitoring, stock and records", "NURSERY-007 Pengangkutan dan pengiriman bibit": "NURSERY-007 Transporting and delivering seedlings", "RESTORE-001 Pemilihan lokasi penanaman": "RESTORE-001 Selecting planting sites", "RESTORE-002 Penanaman": "RESTORE-002 Planting", "RESTORE-003 Pemeliharaan, pemantauan dan penyulaman": "RESTORE-003 Maintenance, monitoring and replacement planting", "BIO-SMART-001 Patroli SMART": "BIO-SMART-001 SMART patrol", "BIO-CT-001 Pemasangan kamera intai": "BIO-CT-001 Camera trap installation", "BIO-PAM-001 Pemantauan akustik pasif": "BIO-PAM-001 Passive acoustic monitoring", "BIO-PSP-001 Pemantauan vegetasi plot contoh permanen (PSP)": "BIO-PSP-001 Permanent sample plot (PSP) vegetation monitoring", "Keselamatan": "Safety", "Persemaian": "Nursery", "Restorasi": "Restoration", "Biodiversitas": "Biodiversity", "Tabel": "Tables", "Formulir": "Forms", "Rujukan": "References", "Lampiran": "Appendices"};
+  document.querySelectorAll(".navbar .menu-text, .navbar .dropdown-text").forEach(function (el) {
+    var t = el.textContent.trim(); if (names[t]) el.textContent = names[t];
+  });
+  document.querySelectorAll(".navbar a[href]").forEach(function (a) {
+    var h = a.getAttribute("href");
+    if (/(^|\/)id\//.test(h)) a.setAttribute("href", h.replace(/(^|\/)id\//, "$1en/"));
+    else if (a.classList.contains("navbar-brand")) a.setAttribute("href", document.querySelector('meta[name="quarto:offset"]').content + "en/index.html");
+  });
+});
+</script>

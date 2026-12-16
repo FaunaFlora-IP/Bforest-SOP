@@ -1,0 +1,87 @@
+---
+title: "NURSERY-003 Sowing seeds in seedbeds"
+lang: en
+---
+
+::: doc-line
+**Document No.:** NURSERY-003 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+For every seed lot
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 01
+:::
+::::::
+
+**Objective.** Achieve high, even germination with few early deaths.
+
+**Scope.** Seedbed and sowing medium, seed treatment, care, and pricking out into polybags.
+
+## Before you start
+
+- Use only seeds from healthy, mature mother trees. Seeds must not be rotten, cracked, damaged or diseased.
+
+## Steps
+
+### Stage 1 – Prepare the seedbed
+
+1.  Spread a 5 cm layer of gravel or coarse sand for drainage.
+2.  Fill with a 1:1 mix of fine sand and soil, 10–15 cm deep. Level it with a board.
+
+### Stage 2 – Sterilise the medium
+
+3.  Pour boiling water evenly over the bed.
+
+### Stage 3 – Treat the seeds
+
+4.  Hard-coated seeds (e.g. Sengon, Albizia, Parkia): put them in hot water at about 80 °C for 5–10 minutes, then in cold water for 12–24 hours.
+5.  Soft-coated seeds (Dipterocarps, Nephelium): soak in clean water for about 12 hours, and do not let them dry out.
+
+### Stage 4 – Sow
+
+6.  Fine seeds (Ficus, Jabon, Pulai): mix 1:10 with dry fine sand, spread evenly, and cover with 1–2 mm of fine sand.
+7.  Medium and large seeds (Sengon, Balam, *Syzygium*): make furrows 0.5–1 cm deep, 5 cm apart. Place seeds one by one, root end down, and cover to the depth of the seed size.
+
+### Stage 5 – Cover and water
+
+8.  Water with a fine spray so that seeds do not wash away.
+9.  Cover the bed with clear plastic.
+
+### Stage 6 – Care and monitor
+
+10. Spray once or twice a day. Keep the medium moist, not waterlogged.
+11. Open the cover every morning between 07:00 and 09:00 for air circulation, then close it again.
+12. If wilting or stem rot appears, remove the affected seedlings with their medium and isolate that bed.
+
+### Stage 7 – Prick out and move to beds
+
+13. Move seedlings into polybags filled with growing medium when they have at least 2 true leaves, an upright strong stem, a height of about 3–5 cm, and roots strong enough to be moved.
+14. When the polybags are placed in the nursery beds, record them on Form 01 / F01_Bibit_Masuk.
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Letting soft seeds dry out.
+- Sowing too deep.
+- Keeping the cover closed all day.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

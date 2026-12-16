@@ -1,0 +1,70 @@
+---
+title: "NURSERY-005 Pemeliharaan dan pengerasan bibit"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** NURSERY-005 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian dan pekerja lapangan
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap hari, dari penyapihan sampai pengiriman
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Tidak ada. Ikuti poster perawatan di persemaian.
+:::
+::::
+
+**Tujuan.** Menjaga bibit tetap sehat, dan membuatnya cukup kuat untuk lapangan.
+
+**Ruang lingkup.** Penyiraman, penyiangan, pemindahan polibag, pengerasan.
+
+## Langkah
+
+### Setiap hari: siram
+
+1. Siram dua kali sehari, pukul 07.00–09.30 dan 15.00–16.30, dengan semprotan halus, sampai air menetes dari polibag.
+
+2. Pada hari hujan, siram hanya bila media terasa kering.
+
+### Setiap hari: memantau bibit
+
+3. Periksa daun rusak, layu, bercak dan batang busuk.
+
+4. Segera pindahkan bibit sakit ke bedeng karantina.
+
+5. Ambil hama dan buang daun sakit dengan tangan.
+
+6. Cabut gulma jika ada di polibag dengan tangan tanpa mengganggu akar.
+
+7. Pindahkan polibag bibit yang mati ke area bedeng terpisah, agar dihitung pada hitungan akhir bulan (NURSERY-006).
+
+### Sebulan sebelum tanam: pengerasan
+
+8. Pindahkan bibit bertahap dari naungan ke tempat yang lebih terbuka.
+
+9. Kurangi penyiraman bertahap, misalnya dari dua kali menjadi sekali sehari. Awasi bibit yang layu berat.
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Menyiram saat hujan lebat.
+- Melewatkan pengerasan.
+- Membiarkan bibit sakit di samping bibit sehat.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

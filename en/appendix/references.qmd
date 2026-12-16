@@ -1,0 +1,28 @@
+---
+title: "Appendix R – References"
+lang: en
+---
+
+Badan Standardisasi Nasional (2011). SNI 7724:2011 Pengukuran dan penghitungan cadangan karbon – Pengukuran lapangan untuk penaksiran cadangan karbon hutan (ground based forest carbon accounting). BSN, Jakarta.
+
+Chave, J., Réjou-Méchain, M., Búrquez, A., dkk. (2014). Improved allometric models to estimate the aboveground biomass of tropical trees. Global Change Biology, 20(10), 3177–3190. https://doi.org/10.1111/gcb.12629
+
+Direktorat Jenderal Planologi Kehutanan (2025). Petunjuk Teknis Inventarisasi Tegakan Hutan dan Tumbuhan Non Kayu dalam rangka Inventarisasi Hutan Tingkat Nasional (IHN 2.0). Lampiran Keputusan Direktur Jenderal Planologi Kehutanan Nomor 3 Tahun 2025. Kementerian Kehutanan, Jakarta.
+
+Elliott, S., Blakesley, D. dan Hardwick, K. (2013). Restoring Tropical Forests: A Practical Guide. Royal Botanic Gardens, Kew.
+
+Gann, G. D., McDonald, T., Walder, B., dkk. (2019). International principles and standards for the practice of ecological restoration. Second edition. Restoration Ecology, 27(S1), S1–S46. https://doi.org/10.1111/rec.13035
+
+Hall, F. C. (2001). Photo Point Monitoring Handbook: Part A – Field Procedures. General Technical Report PNW-GTR-526. USDA Forest Service, Pacific Northwest Research Station, Portland, Oregon.
+
+Hill, A. P., Prince, P., Piña Covarrubias, E., Doncaster, C. P., Snaddon, J. L. dan Rogers, A. (2018). AudioMoth: Evaluation of a smart open acoustic device for monitoring biodiversity and the environment. Methods in Ecology and Evolution, 9(5), 1199–1211. https://doi.org/10.1111/2041-210X.12955
+
+Jaenicke, H. (1999). Good Tree Nursery Practices: Practical Guidelines for Research Nurseries. International Centre for Research in Agroforestry (ICRAF), Nairobi.
+
+Rovero, F. dan Zimmermann, F. (ed.) (2016). Camera Trapping for Wildlife Research. Pelagic Publishing, Exeter.
+
+Sugai, L. S. M., Silva, T. S. F., Ribeiro, J. W. dan Llusia, D. (2019). Terrestrial passive acoustic monitoring: review and perspectives. BioScience, 69(1), 15–25. https://doi.org/10.1093/biosci/biy147
+
+Verra (2023). VM0047 Afforestation, Reforestation and Revegetation, v1.0. Verified Carbon Standard, Washington, DC.
+
+Wearn, O. R. dan Glover-Kapfer, P. (2017). Camera-trapping for Conservation: A Guide to Best-practices. WWF Conservation Technology Series 1(1). WWF-UK, Woking.

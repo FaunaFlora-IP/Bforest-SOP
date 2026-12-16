@@ -1,0 +1,53 @@
+---
+title: "ESS-002 Pupuk alami"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** ESS-002 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas lapangan
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Saat tanam, dan hanya di blok yang dikonfirmasi kurang subur
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 07 (pupuk alami)
+:::
+::::
+
+**Tujuan.** Memakai pupuk hanya bila tanah membutuhkannya, dan hanya pupuk alami.
+
+**Ruang lingkup.** Lubang tanam di blok restorasi
+
+## Sebelum mulai
+
+- Hanya diperbolehkan menggunakan pupuk kandang, kompos atau pupuk alami lain.
+- Pakai hanya di blok yang dikonfirmasi kurang subur oleh botanis saat peninjauan lokasi.
+
+## Langkah
+
+### Saat tanam
+
+1. Pastikan blok sudah dinyatakan kurang subur oleh botanis. Bila tidak, jangan memakai pupuk.
+
+2. Pastikan pupuk sudah matang: gelap, gembur dan tidak berbau tajam.
+
+3. Pakai sarung tangan dan cuci tangan sesudahnya.
+
+4. Catat di Form 07 pada hari yang sama
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

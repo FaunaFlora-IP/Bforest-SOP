@@ -1,0 +1,88 @@
+---
+title: "ESS-001 Keselamatan kerja dan APD"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** ESS-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Petugas pengaman; pengawas persemaian dan lapangan
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Sebelum dan selama semua pekerjaan persemaian dan lapangan
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 06 (insiden)
+:::
+::::
+
+**Tujuan.** Menjaga setiap pekerja, kontraktor dan tamu tetap aman, dan memastikan semua orang tahu apa yang harus dilakukan saat keadaan darurat.
+
+**Ruang lingkup.** Pekerjaan persemaian, pengangkutan bibit, penanaman, pemeliharaan, pemantauan dan patroli.
+
+## Sebelum mulai
+
+- Kotak P3K dan telepon atau radio yang berfungsi ada di lokasi kerja.
+
+## Langkah
+
+### Tahap 1 – Periksa sebelum bekerja
+
+1. Periksa semua alat dan perlengkapan untuk memastikan berfungsi baik dan tidak membahayakan.
+
+2. Periksa alat potong, paranet, tiang, sistem penyiraman, bedeng persemaian dan bedeng tabur dari kerusakan atau cacat.
+
+3. Pastikan semua APD yang diperlukan tersedia dan dalam kondisi baik
+
+4. Periksa area kerja dari bahaya seperti tanah licin, pohon tidak stabil, cabang jatuh, atau satwa berbahaya.
+
+5. Pastikan perlengkapan P3K, air minum, dan alat komunikasi tersedia saat dibutuhkan.
+
+6. Laporkan dan ganti atau perbaiki peralatan dan APD yang rusak sebelum dipakai.
+
+7. Jangan memakai peralatan yang rusak atau tidak aman sampai diperbaiki atau diganti.
+
+8. Jangan menyeberangi sungai untuk kegiatan apapun ketika debit air sungai sedang tinggi
+
+### Tahap 2 – Pakai APD yang sesuai
+
+9. Semua pekerja wajib memakai APD yang sesuai dengan kegiatan dan bahaya yang teridentifikasi
+
+| **Kegiatan** | **APD wajib** |
+|----|----|
+| Pekerjaan umum persemaian | Alas kaki tertutup dan tidak licin, serta sarung tangan kerja yang sesuai dengan pekerjaan |
+| Pembersihan vegetasi dan penanaman | Sepatu bot, sarung tangan kerja, baju lengan panjang, celana panjang, dan pelindung mata saat memakai alat potong |
+| Penggalian dan penyiapan tanah | Sepatu bot dan sarung tangan kerja |
+| Pemuatan dan pengangkutan bibit | Alas kaki keselamatan, sarung tangan kerja, dan rompi reflektif saat bekerja di sekitar kendaraan |
+| Aplikasi kompos atau pupuk kandang (hanya saat penanaman) | Sarung tangan kerja, baju lengan panjang dan alas kaki tertutup; cuci tangan setelah memegang kompos atau pupuk kandang |
+
+### Tahap 3 – Tanggap darurat
+
+Bila terjadi cedera, sakit, atau kejadian tidak aman:
+
+10. Hentikan pekerjaan dan amankan area.
+
+11. Pindahkan korban dari bahaya hanya bila aman.
+
+12. Berikan pertolongan pertama sesuai tingkat pelatihan penolong.
+
+13. Hubungi layanan medis darurat atau atur evakuasi bila perlu.
+
+14. Segera beri tahu Pengawas Persemaian.
+
+15. Catat kejadian di Form 06 pada hari yang sama: apa yang terjadi, di mana, penyebabnya, pertolongan pertama yang diberikan, dan apa yang dilakukan agar tidak terulang.
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

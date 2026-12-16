@@ -1,0 +1,91 @@
+---
+title: "BIO-PAM-001 Passive acoustic monitoring"
+lang: en
+---
+
+::: doc-line
+**Document No.:** BIO-PAM-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Acoustic survey coordinator
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every acoustic station
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 10 (sound recorder installation)
+:::
+::::::
+
+**Objective.** Install AudioMoth recorders so that they record birds, primates and other vocal animals reliably and produce data comparable between stations and years.
+
+**Scope.** Team and equipment, settings, station selection, installation, testing, maintenance, retrieval and data storage.
+
+## Before you start
+
+- A team of 2–3: one leader (stations, settings, data) and field assistants.
+- Equipment: AudioMoth recorders with waterproof cases, new AA batteries, microSD cards labelled with the recorder ID, GPS, pocket camera, straps, roll-up whiteboard, Form 10 and machete.
+- Every AudioMoth to be taken has had all functions tested and is set to the acoustic recording profile (Table T5) using the AudioMoth configuration app.
+
+## Steps
+
+### Stage 1 – Choose the station
+
+1.  Place stations according to the survey design. Keep stations at least 2 km apart so that one sound is not recorded at two stations.
+2.  Keep recorders away from constant noise sources: fast rivers, waterfalls, roads and settlements.
+
+### Stage 2 – Mount the recorder
+
+3.  Tie the recorder to a sturdy tree trunk, then record the recorder height (cm).
+
+### Stage 3 – Test and switch on
+
+4.  Make sure the AudioMoth clock is set to UTC+7 and the recording profile matches Table T5.
+
+![Figure 17 – AudioMoth recording schedule: record 10 minutes, pause 30 minutes, over 24 hours. Full profile in Table T5.](../../images/image17.png){.sop-fig fig-alt="Figure 17 – AudioMoth recording schedule: record 10 minutes, pause 30 minutes, over 24 hours. Full profile in Table T5."}
+
+5.  Test the microphone by checking the status light, then slide the switch to CUSTOM so the recorder follows the schedule.
+6.  Write recorder ID, station, coordinates, date and time on the whiteboard, then photograph the board with the mounted recorder.
+7.  Record the installation on Form 10 (PASANG), including the configuration file name, and keep the paper sheet for scanning.
+
+### Stage 4 – Maintain and retrieve
+
+8.  At each visit, check the recorder, replace batteries and microSD card if needed, and record it on Form 10 (CEK).
+9.  At retrieval, repeat the whiteboard photo and record the last working time on Form 10 (BONGKAR). Periods without proof of operation count as down time.
+
+### Stage 5 – Manage the data
+
+10. Copy the card to two separate places and check both before formatting the card. Do not alter the raw copy (NAS 00_Raw).
+11. Organise by session → station, together with the CONFIG.TXT file from the card. Make sure station IDs are identical in the folders and on Form 10.
+12. Calculate effort from active recording hours.
+13. Give a copy of the data and the typed Form 10 to the analysis team. Species identification, validation and acoustic indices follow the acoustic analysis SOP.
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Effort is calculated from verified hours.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Installing near a rushing river or other noise source.
+- Forgetting to slide the switch to CUSTOM, so the recorder does not follow the schedule.
+- Formatting the card before the copies are checked.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

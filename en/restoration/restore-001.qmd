@@ -1,0 +1,112 @@
+---
+title: "RESTORE-001 Selecting planting sites"
+lang: en
+---
+
+::: doc-line
+**Document No.:** RESTORE-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Restoration coordinator with the GIS officer and community facilitator
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every candidate planting block, before seedlings are allocated
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 05
+:::
+::::::
+
+**Objective.** Standardise how planting sites are selected in the field.
+
+**Scope.** Identifying the LPHD members who will plant and maintain each block, site survey, fixed photo points, planting decision and block prescription.
+
+## Steps
+
+### Stage 1 – Choose planting blocks
+
+1.  Choose priority blocks from the existing planting block map.
+2.  Print the block map to take to the field as the work plan.
+
+::: fig-omitted
+Figure 2 (Batu Empang planting block work map) is not shown in the online version.
+:::
+
+### Stage 2 – Identify LPHD members for planting and maintenance
+
+3.  Show the block map to all LPHD members.
+4.  For each block, record who is willing to plant and maintain it.
+
+### Stage 3 – Free, prior and informed consent (Padiatapa) with LPHD members
+
+5.  Show the block map to the members, so they know which area will be worked on.
+6.  Walk the block with them and record its boundary with GPS.
+7.  Explain the restoration activity, the commitment to follow the planting SOP, and the rights and obligations they will have.
+8.  Ask each member whether they are willing to take part voluntarily.
+9.  Write the willing members on Form 05. The members sign it, and the village head or a representative signs the approval.
+
+### Stage 4 – Survey the site by drone (optional)
+
+10. In the block, find an open place large enough for drone *take-off* and *landing*.
+11. Note the height of the tallest tree or object nearby. Ask residents if unsure.
+12. Plan a flight path covering 1 ha in a very open block, or 20 × 20 m in a block with much vegetation.
+13. Flight settings: forward *overlap* at least 80%, side overlap 40%, altitude 50–150 m and always above the tallest object, with a flight path free of obstacles.
+
+![Figure 3 – Drone flight plan for site survey: parallel lines with 80% overlap and 40% sidelap.](../../images/image3.jpeg){.sop-fig fig-alt="Figure 3 – Drone flight plan for site survey: parallel lines with 80% overlap and 40% sidelap."}
+
+14. After the flight, make sure the photos cover the whole block.
+15. Merge the photos into one image (orthomosaic). Save it with the name village code + block + date, e.g. BE212_20-08-2026. Village codes: BE Batu Empang, NM Napal Melintang, MP Muara Pemuat, DND Datuk nan Duo (Table T3).
+
+### Stage 5 – *Fixed photo point*
+
+Once the vegetation cover classes in each planting block have been identified, set the *fixed photo point* (FPP) locations as follows:
+
+16. Identify how many land cover classes the block has. For example, with dense cover and sparse cover, make 2 *fixed photo points*; if there is only one class, make only one.
+17. Place the FPP at each land cover class.
+18. Take photos in the four compass directions (north, east, south, west) and one straight up.
+19. Save the photos with file names following Table T3 in the *fixed photo point* folder.
+
+![Figure 4 – Sketch of a fixed photo point (FPP): four compass directions and one upward photo from the same stake, camera height about 1.5 m, with the information recorded.](../../images/image4.png){.sop-fig fig-alt="Figure 4 – Sketch of a fixed photo point (FPP): four compass directions and one upward photo from the same stake, camera height about 1.5 m, with the information recorded."}
+
+### Stage 6 – Decide the planting location
+
+20. After checking the site, check again whether it is suitable for planting by following the flow in the figure below.
+
+![Figure 5 – Decision flow for the planting location (figure labels in Indonesian).](../../images/image5.jpg){.sop-fig fig-alt="Figure 5 – Decision flow for the planting location (figure labels in Indonesian)."}
+
+21. If there are places that cannot be planted, such as karst, rocky soil and former illegal gold mining (PETI) sites, report them to the Fauna & Flora (FF) team as unplantable areas and analyse another block as a plantable location.
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Every approved block has a signed Form 05.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Choosing a block without LPHD members present.
+- Using the drone map in place of a walked boundary.
+:::
+
+::: {.sop-box .stop}
+[Stop and hold if]{.k}
+
+- LPHD members or other land users do not agree, the boundary is disputed, or there is no permit yet.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description              |
+|---------|------------------|--------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP  |

@@ -1,0 +1,88 @@
+---
+title: "NURSERY-002 Pengadaan dan penerimaan bibit"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** NURSERY-002 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian bersama petugas keuangan
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap penerimaan, dari setiap sumber
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form Pembelian; Form 01
+:::
+::::
+
+**Tujuan.** Menerima hanya bibit kelas A atau B yang sehat dan teridentifikasi benar, serta membayar secara adil bibit yang dibeli.
+
+**Ruang lingkup.** Empat sumber bibit: (1) pengadaan dari masyarakat, (2) cabutan alam, (3) semai dari benih, (4) mitra pelaksana (Cth: BPDAS, KPHP).
+
+## Langkah
+
+### Tahap 1 – Catat penyerahan
+
+1. Bibit yang dibeli: isi *Purchase Order* lebih dulu (nomor PO, tanggal, persemaian, pemasok, jenis, jumlah, harga, total) dan minta pemasok menandatangani pernyataan. Jangan pernah mengosongkan nomor PO.
+
+2. Pada hari penerimaan, isi Form Pembelian dan Form 01
+
+### Tahap 2 – Kelaskan bibit
+
+| **Kelas** | **Uraian** | **Keputusan** |
+|----|----|----|
+| A | Tinggi sesuai kelompoknya (pionir 20–50 cm, MPTS minimal 30 cm, kayu hutan dan RTE minimal 25 cm); akar dan pucuk sehat; batang lurus dan kuat; daun sehat; tanpa hama atau penyakit. | Terima |
+| B | Sedikit menyimpang dari standar atau cacat ringan. | Terima |
+| C | Rusak berat atau akar buruk. | Tolak |
+
+### Tahap 3 – Catat dan serah terima
+
+3. Lengkapi bagian atas Form 01: lokasi pembibitan, tanggal terima, asal bibit, penyetor dan penerima.
+
+4. Tulis setiap jenis sebagai satu baris di Form 01: jumlah diserahkan, diterima (kelas A + B) dan ditolak (kelas C).
+
+5. Pemasok dan pengawas persemaian menandatangani serah terima (BAST). Berikan salinannya kepada pemasok.
+
+### Tahap 4 – Bayar
+
+6. Bayar hanya bibit yang diterima (kelas A dan B).
+
+7. Simpan kuitansi serta bukti pembayaran tunai bertanda tangan atau slip transfer bank, sesuai cara pembayarannya. Petugas keuangan mencatat pembayaran dengan nomor PO yang sama seperti di Form 01.
+
+8. Untuk bibit dari mitra (misalnya BPDAS dan KPHP), simpan surat jalan atau berita acara serah terima. Tidak ada pembayaran dari mitra pemerintah.
+
+### Tahap 5 – Pengelompokan bibit
+
+9. Kelompokkan bibit di bedeng berdasarkan jenis dan tanggal masuk.
+
+10. Tulis jenis dan tanggal masuk tersebut di papan penanda di setiap bedeng.
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Setiap lot yang dibeli memiliki nomor PO di Form 01 dan di pembayaran.
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Mengosongkan nomor PO.
+- Menerima kelas C demi mengejar target.
+- Membayar jumlah yang diserahkan, bukan jumlah yang diterima.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

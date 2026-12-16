@@ -1,0 +1,121 @@
+---
+title: "BIO-SMART-001 Patroli SMART"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** BIO-SMART-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Petugas KPHP Limau dan petugas lapang
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap patroli SMART di wilayah B-Forest.
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Formulir Persiapan Patroli dan Form Pergerakan Patroli
+:::
+::::
+
+**Tujuan.** Melaksanakan patroli yang aman dan terencana
+
+**Ruang lingkup.** Perencanaan, tim dan risiko, kerja lapangan, ancaman, keselamatan, komunikasi, data dan evaluasi
+
+## Sebelum mulai
+
+- Setiap patroli dipimpin petugas KPHP Limau yang memegang mandat penegakan hukum.
+- Setiap anggota memegang Surat Perintah Tugas (SPT) dari kepala KPHP dan/atau kepala desa atau LPHD/A.
+
+## Langkah
+
+### Tahap 1 – Rencanakan
+
+1. Adakan rapat perencanaan dengan KPHP, anggota tim, perangkat desa, LPHD/A serta perwakilan pemuda dan perempuan.
+
+2. Pilih lokasi berdasarkan laporan ancaman dari masyarakat, hasil SMART sebelumnya dan area yang lama tidak dipatroli.
+
+3. Rencanakan jalur: akses masuk dan keluar, medan, sungai besar, cuaca, lokasi kemah, waktu dan tempat melapor, serta jalur alternatif.
+
+### Tahap 2 – Siapkan tim dan peralatan
+
+4. Bentuk tim 4–8 orang dengan anggota masyarakat yang sehat, mengenal wilayah dan dapat memakai GPS, teropong, kamera dan lembar kerja.
+
+5. Kaji risiko terkait medan, cuaca, penerimaan masyarakat dan satwa berbahaya, lalu atur transportasi serta titik antar dan jemput.
+
+6. Periksa peralatan sehari sebelumnya: perlengkapan pribadi, GPS, kompas dan peta 1:50.000, telepon, radio atau telepon satelit, kamera, baterai, lembar kerja, SPT, perlengkapan kemah, kotak P3K, tali.
+
+7. Ketua menandatangani Formulir Persiapan Patroli dan menyerahkannya kepada koordinator sebelum berangkat.
+
+### Tahap 3 – Patroli dan catat
+
+8. Nyalakan track GPS dan perangkat *SMART Mobile* selama patroli; matikan saat istirahat dan berkemah. Catat pencarian aktif terpisah dari perjalanan.
+
+9. Catat setiap pengamatan di perangkat *SMART Mobile* perwakilan tim.
+
+10. Sebagai cadangan, catat juga setiap pengamatan di lembar kerja dan sebagai titik GPS dengan foto: satwa dan tandanya, ancaman, titik awal, kemah dan akhir, titik sinyal.
+
+### Tahap 4 – Tangani ancaman
+
+11. Jerat: setiap anggota boleh membongkar dan membawanya; bawa kembali sebagai barang bukti bila memungkinkan.
+
+12. Terduga pelaku: hanya petugas KPHP yang memutuskan dan mengambil tindakan. Anggota lain tidak mendekati, menanyai, menahan atau melucuti siapa pun; mereka mencatat dari jarak aman.
+
+### Tahap 5 – Tetap aman
+
+13. Berkemah mulai pukul 16.00 (lebih awal bila cuaca buruk), dekat air, jauh dari jalur satwa, di atas batas banjir, jauh dari pohon mati.
+
+14. Bila ada masalah gunakan STOP: duduk, pikir, amati, rencanakan.
+
+15. Sungai dan tebing: seberangi di titik paling aman, perenang atau pemanjat terbaik lebih dulu, tali minimal 9,8 mm dengan jangkar dan cadangan.
+
+16. Cuaca ekstrem: berhenti, berlindung, lapor. Satwa berbahaya: tidak berjalan malam, tetap tenang, mundur perlahan, peringatkan yang lain. Sakit atau cedera: istirahat dan lapor.
+
+### Tahap 6 – Berkomunikasi
+
+17. Beri tahu kepala desa atau pengelola lahan sebelum memasuki wilayahnya. Laporkan aktivitas ilegal dan perubahan jalur kepada kepala KPHP, koordinator dan perangkat desa.
+
+18. Dalam keadaan darurat ketua segera melapor; KPHP, koordinator dan perangkat desa mengatur bantuan (BBTNKS, polisi, BNPB, BASARNAS, pemerintah daerah).
+
+### Tahap 7 – Setelah patroli
+
+19. Pastikan lembar kerja, foto dan berkas GPX lengkap. Unduh GPX dan kosongkan GPS.
+
+20. Lakukan evaluasi singkat dengan tim, lalu masukkan data ke SMART. Perbaiki kesalahan dengan alasan dan simpan data asli.
+
+21. Kirim ekspor SMART ke admin KPHP Limau Unit VII dan basis data B-Forest; serahkan laporan patroli kepada kepala UPTD KPHP Limau Unit VII.
+
+22. Adakan rapat evaluasi (KPHP, koordinator, perangkat desa) dan rencanakan patroli berikutnya.
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Setiap patroli memiliki Formulir Persiapan Patroli yang ditandatangani, GPS, lembar kerja dan perangkat *SMART Mobile*
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Membiarkan track GPS menyala di kemah.
+- Anggota non-KPHP menghadapi pelaku.
+- Tidak melaporkan perubahan jalur.
+:::
+
+::: {.sop-box .stop}
+[Hentikan dan tahan bila]{.k}
+
+- Ada anggota yang tidak sehat, atau cuaca atau medan tidak aman.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

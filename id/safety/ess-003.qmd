@@ -1,0 +1,68 @@
+---
+title: "ESS-003 Pengelolaan sampah dan polibag"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** ESS-003 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian dan pengawas lapangan
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap hari di persemaian; setiap pengiriman dan hari tanam
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Tidak ada
+:::
+::::
+
+**Tujuan.** Menjaga persemaian dan lokasi tanam bebas dari plastik dan sampah lain, dan memastikan setiap polibag yang dikirim ke lapangan kembali.
+
+**Ruang lingkup.** Sampah persemaian dan polibag di lokasi tanam.
+
+## Sebelum mulai
+
+- Wadah sampah berlabel dan karung pengumpul tersedia.
+
+## Langkah
+
+### Tahap 1 – Sampah persemaian
+
+1. Sediakan wadah terpisah untuk sampah organik dan anorganik di persemaian.
+
+2. Kumpulkan polibag rusak, kemasan plastik, botol, tali rafia dan plastik lain yang tidak dapat dipakai ulang, dan masukkan ke wadah sampah anorganik.
+
+3. Masukkan daun, akar dan sampah organik lain ke wadah sampah organik, dan kubur ke lokasi yang sudah disepakati
+
+4. Tutup atau amankan wadah sampah agar sampah tidak terbang.
+
+### Tahap 2 – Polibag di lokasi tanam
+
+5. Bawa dua karung ke lokasi tanam: satu untuk polibag yang dapat dipakai ulang dan satu untuk polibag rusak.
+
+6. Lepas setiap polibag dengan hati-hati sebelum menanam, dan langsung masukkan ke karung.
+
+7. Jangan pernah meninggalkan polibag di lubang tanam atau di mana pun di area restorasi.
+
+8. Sebelum meninggalkan lokasi, telusuri area yang ditanam dan pungut polibag atau sampah lain yang tertinggal.
+
+9. Bawa semua polibag bekas kembali ke persemaian.
+
+10. Bersihkan dan simpan polibag yang dapat dipakai ulang untuk persemaian berikutnya.
+
+11. Masukkan polibag rusak ke wadah sampah anorganik untuk didaur ulang atau dibuang. Jangan membakar atau mengubur plastik.
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

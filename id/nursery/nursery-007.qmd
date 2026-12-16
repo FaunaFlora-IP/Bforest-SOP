@@ -1,0 +1,62 @@
+---
+title: "NURSERY-007 Pengangkutan dan pengiriman bibit"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** NURSERY-007 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap pengiriman ke lokasi tanam
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 02b
+:::
+::::
+
+**Tujuan.** Membawa bibit ke lokasi tanam tanpa kering, rusak atau hilang.
+
+**Ruang lingkup.** Persiapan, pemuatan, perjalanan, pembongkaran dan penampungan.
+
+## Sebelum mulai
+
+- Pengawas lapangan memberi tahu persemaian blok, tanggal, jenis dan jumlah bibit yang dibutuhkan dari RESTORE-001.
+
+## Langkah
+
+### Transportasi bibit
+
+1. Angkut hanya bibit yang sehat dan siap tanam (SIAP, NURSERY-006).
+
+2. Gunakan kendaraan dengan keranjang atau karung.
+
+3. Kemas bibit dengan baik agar tidak rusak selama perjalanan.
+
+![Contoh kendaraan yang disiapkan dengan baik untuk mengangkut bibit.](../../images/kendangkut.jpeg){fig-align="center"}
+
+### Catat
+
+4. Pengawas persemaian dan mitra restorasi menandatangani Form 02b (jenis, jumlah, ID blok tanam).
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Menarik batang pada saat memuat dan membongkar bibit.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

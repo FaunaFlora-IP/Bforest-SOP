@@ -1,0 +1,109 @@
+---
+title: "NURSERY-004 Pengambilan dan pemulihan bibit cabutan"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** NURSERY-004 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap pengambilan
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 01
+:::
+::::
+
+**Tujuan.** Mengambil anakan alam tanpa merusak regenerasi alami dan memulihkannya dari stres pemindahan.
+
+**Ruang lingkup.** Pemilihan, pencabutan, sortasi, perlakuan akar dan daun, penyapihan dan aklimatisasi.
+
+## Sebelum mulai
+
+- Mendapatkan persetujuan dari LPHD untuk lokasi pengambilan.
+- Polibag berisi media tanam sudah siap di persemaian sebelum pengambilan.
+
+## Langkah
+
+### Tahap 1 – Siapkan tim
+
+1. Pengawas persemaian memberi pengarahan tentang lokasi, jenis dan jumlah target, tugas, dan keselamatan.
+
+2. Bawa cangkul kecil, sekop tangan, parang, gunting stek tajam dan bersih, keranjang, karung atau plastik pembungkus akar, sprayer dan label.
+
+### Tahap 2 – Pilih
+
+3. Pilih anakan sehat setinggi 20–50 cm dengan batang lurus, pucuk aktif dan tajuk baik.
+
+4. Hindari anakan yang terlalu muda atau tua, tumbuh di batu atau berakar tunggang dalam.
+
+5. Ambil tidak lebih dari 20–30% anakan suatu jenis di satu petak; sisakan untuk regenerasi.
+
+### Tahap 3 – Cabut
+
+6. Gali di sekeliling anakan dan angkat beserta gumpalan tanahnya. Jangan mencabut dengan menarik batang.
+
+7. Simpan anakan di tempat teduh.
+
+### Tahap 4 – Sortir
+
+8. Pisahkan anakan dengan batang atau akar rusak, layu berat, hama atau penyakit.
+
+### Tahap 5 – Perlakuan akar
+
+9. Bersihkan tanah berlebih dengan hati-hati.
+
+10. Potong hanya akar yang rusak, busuk atau patah dan akar tunggang yang lebih panjang daripada polibag; pertahankan akar samping dan akar rambut yang sehat.
+
+### Tahap 6 – Kurangi daun
+
+11. Kurangi luas daun sekitar 50–75% sesuai ukuran daun; buang daun tua dan rusak lebih dulu.
+
+12. Jangan membuang semua daun.
+
+### Tahap 7 – Sapih ke polibag
+
+13. Buat lubang yang cukup untuk akar di media yang lembap.
+
+14. Tegakkan anakan dengan akar pada posisi alami (tidak membentuk huruf J), leher akar sejajar permukaan media.
+
+15. Padatkan media perlahan dan siram sampai lembap merata.
+
+### Tahap 8 – Sungkup pemulihan
+
+16. Masukkan anakan ke sungkup plastik bening atau UV yang tertutup, terlindung dari angin dan matahari langsung, selama 2–4 minggu.
+
+17. Buka hanya untuk memeriksa atau menyiram.
+
+### Tahap 9 – Aklimatisasi dan pindahkan ke bedeng naungan
+
+18. Bila muncul tunas baru, daun hijau dan batang kokoh, buka sungkup bertahap selama beberapa hari, lalu pindahkan ke bedeng naungan.
+
+19. Catat hanya bibit yang pulih dan dipindah ke bedeng naungan di Form 01. Anakan yang diambil, disapih atau mati di sungkup tidak dicatat.
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Mencabut anakan dengan menarik batang.
+- Membiarkan akar atau anakan baru di bawah matahari.
+- Membuang semua daun.
+- Menanam terlalu dalam.
+- Menumpuk anakan saat pengangkutan.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

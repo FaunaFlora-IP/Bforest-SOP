@@ -1,0 +1,52 @@
+---
+title: "ESS-002 Natural fertiliser"
+lang: en
+---
+
+::: doc-line
+**Document No.:** ESS-002 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Field supervisor
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+At planting, and only in blocks confirmed as infertile
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 07 (natural fertiliser)
+:::
+::::::
+
+**Objective.** Use fertiliser only when the soil needs it, and only natural fertiliser.
+
+**Scope.** Planting holes in restoration blocks
+
+## Before you start
+
+- Only animal manure, compost or other natural fertiliser is allowed.
+- Use it only in blocks that a botanist confirmed as infertile during the site survey.
+
+## Steps
+
+### At planting
+
+1.  Make sure a botanist has declared the block infertile. If not, do not use fertiliser.
+2.  Make sure the fertiliser is mature: dark, crumbly and without a sharp smell.
+3.  Wear gloves and wash your hands afterwards.
+4.  Record it on Form 07 the same day.
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

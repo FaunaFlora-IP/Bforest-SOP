@@ -1,0 +1,54 @@
+---
+title: "NURSERY-001 Preparing growing media and polybags"
+lang: en
+---
+
+::: doc-line
+**Document No.:** NURSERY-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Before filling polybags
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+None
+:::
+::::::
+
+**Objective.** Prepare one standard growing medium without compost for all seedlings.
+
+**Scope.** All four nurseries.
+
+## Before you start
+
+- Topsoil, coffee husk charcoal, a sieve, shovel, tarpaulin and measuring bucket are ready.
+
+## Steps
+
+### Prepare the growing medium
+
+1.  Take topsoil from the top 20 cm, from a site with healthy vegetation, away from roads and waste sites.
+2.  Sieve the soil to remove stones, roots and clods.
+3.  Mix 2 buckets of soil with 1 bucket of coffee husk charcoal on a tarpaulin until the colour is even.
+4.  If the mix is dry, sprinkle water until it is moist but does not drip when squeezed.
+5.  Fill polybags firmly to 1–2 cm below the rim.
+6.  Do not add compost, animal manure, chemical fertilizer or pesticide.
+7.  Store leftover medium covered, off the ground and protected from rain.
+
+## Revision and version history and description
+
+| Version | Date             | Description              |
+|---------|------------------|--------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP. |

@@ -1,0 +1,119 @@
+---
+title: "BIO-CT-001 Pemasangan kamera intai"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** BIO-CT-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Koordinator survei kamera intai
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap stasiun kamera
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 09 (lembar data kamera intai)
+:::
+::::
+
+**Tujuan.** Memasang kamera intai agar mendeteksi satwa dengan andal dan menghasilkan data yang dapat dibandingkan antarstasiun dan tahun.
+
+**Ruang lingkup.** Tim dan peralatan, pengaturan, pemilihan stasiun, pemasangan, pengujian, perawatan, pengambilan dan data.
+
+## Sebelum mulai
+
+- Tim 4 orang: satu ketua (jalur, stasiun, data) dan tiga asisten lapangan
+- Peralatan: kamera intai, baterai AA baru, kartu SD berlabel ID kamera, GPS, kamera saku, tali karet, papan tulis gulung, lembar data dan parang.
+- Setiap unit kamera yang akan dibawa sudah diuji semua fitur dan fungsinya, dan diatur dengan profil perekaman kamera intai (Tabel T4): aktif 24 jam, 3 foto atau video 10 detik per picu.
+
+## Langkah
+
+### Tahap 1 – Pilih stasiun
+
+1. Jaga jarak antarstasiun minimal 1,5 km
+
+2. Cari tempat terbaik: tanda satwa segar (jejak, galian, cakaran, kotoran), kubangan atau sesapan, pertemuan jalur aktif, jalur punggungan panjang. Hindari tepi air dan rawa yang sering banjir.
+
+### Tahap 2 – Pasang kamera
+
+3. Gunakan pohon hidup yang kokoh (tanpa getah, busuk atau sarang serangga) sekitar 3 m dari jalur.
+
+4. Lensa 30–40 cm di atas jalur, sejajar jalur, tidak menghadap matahari terbit atau terbenam. Tanpa umpan atau pemikat.
+
+![Gambar 6 – Tinggi kamera: lensa 30–40 cm di atas jalur target, pada jalur datar dan miring.](../../images/image6.png){.sop-fig fig-alt="Gambar 6 – Tinggi kamera: lensa 30–40 cm di atas jalur target, pada jalur datar dan miring."}
+
+![Gambar 7 – Tinggi kamera di lapangan: terlalu tinggi dan terlalu rendah (atas) dan optimal (bawah).](../../images/image7.jpeg){.sop-fig fig-alt="Gambar 7 – Tinggi kamera di lapangan: terlalu tinggi dan terlalu rendah (atas) dan optimal (bawah)."}
+
+5. Kamera berpasangan: di kedua sisi jalur, tidak sejajar, tidak saling berhadapan.
+
+![Gambar 8 – Kamera berpasangan di satu stasiun: disarankan (tidak sejajar di kedua sisi jalur) dan dihindari (saling berhadapan, lampu kilat merusak gambar).](../../images/image8.png){.sop-fig fig-alt="Gambar 8 – Kamera berpasangan di satu stasiun: disarankan (tidak sejajar di kedua sisi jalur) dan dihindari (saling berhadapan, lampu kilat merusak gambar)."}
+
+![Gambar 9 – Posisi satwa yang disarankan dalam bingkai: salah (atas) dan benar, seluruh sisi tubuh (bawah).](../../images/image9.jpeg){.sop-fig fig-alt="Gambar 9 – Posisi satwa yang disarankan dalam bingkai: salah (atas) dan benar, seluruh sisi tubuh (bawah)."}
+
+6. Cabut tumbuhan yang menghalangi pandangan atau memicu sensor, tanpa membersihkan berlebihan. Letakkan batu datar atau daun lebar di bawah kamera.
+
+![Gambar 10 – Hasil bila vegetasi di depan kamera tidak dibersihkan.](../../images/image10.jpeg){.sop-fig fig-alt="Gambar 10 – Hasil bila vegetasi di depan kamera tidak dibersihkan."}
+
+### Tahap 3 – Uji dan nyalakan
+
+7. Uji zona deteksi (tes bawaan atau orang merangkak di jalur) dan periksa gambarnya.
+
+![Gambar 11 – Menguji posisi kamera di jalur (tes berjalan atau merangkak).](../../images/image11.jpeg){.sop-fig fig-alt="Gambar 11 – Menguji posisi kamera di jalur (tes berjalan atau merangkak)."}
+
+8. Tulis ID kamera, stasiun, koordinat, tanggal dan jam di papan tulis, nyalakan kamera dan foto papan bersama tim. Kunci kamera.
+
+![Gambar 12 – Foto papan tulis berisi informasi stasiun saat pemasangan dan pengambilan.](../../images/image12.jpeg){.sop-fig fig-alt="Gambar 12 – Foto papan tulis berisi informasi stasiun saat pemasangan dan pengambilan."}
+
+9. Catat pemasangan di Form 09 (PASANG) dan simpan lembar kertasnya untuk dipindai. Jangan merokok atau meninggalkan sisa makanan.
+
+### Tahap 4 – Ambil
+
+10. Saat pengambilan, ulangi foto papan tulis dan catat waktu kerja terakhir di Form 09 (BONGKAR). Periode tanpa bukti operasi dihitung sebagai waktu mati.
+
+### Tahap 5 – Kelola data
+
+11. Salin kartu ke dua tempat terpisah dan periksa keduanya sebelum memformat kartu. Jangan mengubah salinan mentah.
+
+12. Susun menurut area studi → stasiun (→ kamera) → jenis.
+
+![Gambar 13 – Struktur folder gambar kamera intai: area studi → stasiun (→ kamera) → jenis.](../../images/image13.png){.sop-fig fig-alt="Gambar 13 – Struktur folder gambar kamera intai: area studi → stasiun (→ kamera) → jenis."}
+
+13. Beri label gambar dengan daftar jenis yang disetujui. Bila memakai model AI, simpan hasil dan versinya dan minta orang memeriksa jenis prioritas, label yang meragukan dan sampel gambar kosong.
+
+14. Periksa jam kamera dan pastikan ID stasiun sama persis di folder dan lembar upaya
+
+15. Masukkan upaya dan deteksi ke lembar data kamera intai. Simpan lembar pindaian, media serta GPX dan shapefile stasiun di foldernya.
+
+![Gambar 14 – Folder data tabel: lembar data digital (Excel) dan lembar lapangan pindaian (PDF).](../../images/image14.png){.sop-fig fig-alt="Gambar 14 – Folder data tabel: lembar data digital (Excel) dan lembar lapangan pindaian (PDF)."}
+
+![Gambar 15 – Folder foto dan video: gambar kamera intai yang tersusun dan foto kegiatan tim.](../../images/image15.png){.sop-fig fig-alt="Gambar 15 – Folder foto dan video: gambar kamera intai yang tersusun dan foto kegiatan tim."}
+
+![Gambar 16 – Folder data spasial: jalur dan titik GPX, serta shapefile stasiun dan grid.](../../images/image16.png){.sop-fig fig-alt="Gambar 16 – Folder data spasial: jalur dan titik GPX, serta shapefile stasiun dan grid."}
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Setiap stasiun memiliki foto papan tulis pemasangan dan pengambilan.
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Memasang terlalu tinggi atau terlalu dekat jalur.
+- Memformat kartu sebelum salinan diperiksa.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

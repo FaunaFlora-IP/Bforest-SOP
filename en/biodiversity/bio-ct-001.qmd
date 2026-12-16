@@ -1,0 +1,116 @@
+---
+title: "BIO-CT-001 Camera trap installation"
+lang: en
+---
+
+::: doc-line
+**Document No.:** BIO-CT-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Camera trap survey coordinator
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every camera station
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 09 (camera trap data sheet)
+:::
+::::::
+
+**Objective.** Install camera traps so that they detect animals reliably and produce data comparable between stations and years.
+
+**Scope.** Team and equipment, settings, station selection, installation, testing, maintenance, retrieval and data.
+
+## Before you start
+
+- A team of 4: one leader (route, stations, data) and three field assistants.
+- Equipment: camera traps, new AA batteries, SD cards labelled with the camera ID, GPS, pocket camera, bungee cord, roll-up whiteboard, data sheets and machete.
+- Every camera unit to be taken has had all features and functions tested, and is set to the camera trap recording profile (Table T4): active 24 hours, 3 photos or a 10-second video per trigger.
+
+## Steps
+
+### Stage 1 – Choose the station
+
+1.  Keep stations at least 1.5 km apart.
+2.  Look for the best spot: fresh animal signs (tracks, diggings, scratches, droppings), wallows or salt licks, junctions of active trails, long ridge trails. Avoid water edges and swamps that flood often.
+
+### Stage 2 – Mount the camera
+
+3.  Use a sturdy living tree (no sap, rot or insect nests) about 3 m from the trail.
+4.  Lens 30–40 cm above the trail, parallel to the trail, not facing sunrise or sunset. No bait or lure.
+
+![Figure 6 – Camera height: lens 30–40 cm above the target trail, on flat and sloping trails.](../../images/image6.png){.sop-fig fig-alt="Figure 6 – Camera height: lens 30–40 cm above the target trail, on flat and sloping trails."}
+
+![Figure 7 – Camera height in the field: too high and too low (top) and optimal (bottom).](../../images/image7.jpeg){.sop-fig fig-alt="Figure 7 – Camera height in the field: too high and too low (top) and optimal (bottom)."}
+
+5.  Paired cameras: on both sides of the trail, not aligned, not facing each other.
+
+![Figure 8 – Paired cameras at one station: recommended (offset on both sides of the trail) and to avoid (facing each other, flash spoils images).](../../images/image8.png){.sop-fig fig-alt="Figure 8 – Paired cameras at one station: recommended (offset on both sides of the trail) and to avoid (facing each other, flash spoils images)."}
+
+![Figure 9 – Recommended animal position in the frame: wrong (top) and right, whole side of the body (bottom).](../../images/image9.jpeg){.sop-fig fig-alt="Figure 9 – Recommended animal position in the frame: wrong (top) and right, whole side of the body (bottom)."}
+
+6.  Remove plants that block the view or trigger the sensor, without over-clearing. Place a flat stone or broad leaf below the camera.
+
+![Figure 10 – Result when vegetation in front of the camera is not cleared.](../../images/image10.jpeg){.sop-fig fig-alt="Figure 10 – Result when vegetation in front of the camera is not cleared."}
+
+### Stage 3 – Test and switch on
+
+7.  Test the detection zone (built-in test or a person crawling on the trail) and check the images.
+
+![Figure 11 – Testing the camera position on the trail (walk or crawl test).](../../images/image11.jpeg){.sop-fig fig-alt="Figure 11 – Testing the camera position on the trail (walk or crawl test)."}
+
+8.  Write camera ID, station, coordinates, date and time on the whiteboard, switch the camera on and photograph the board with the team. Lock the camera.
+
+![Figure 12 – Photo of the whiteboard with station information at installation and retrieval.](../../images/image12.jpeg){.sop-fig fig-alt="Figure 12 – Photo of the whiteboard with station information at installation and retrieval."}
+
+9.  Record the installation on Form 09 (PASANG) and keep the paper sheet for scanning. Do not smoke or leave food scraps.
+
+### Stage 4 – Retrieve
+
+10. At retrieval, repeat the whiteboard photo and record the last working time on Form 09 (BONGKAR). Periods without proof of operation count as down time.
+
+### Stage 5 – Manage the data
+
+11. Copy the card to two separate places and check both before formatting the card. Do not alter the raw copy.
+12. Organise by study area → station (→ camera) → species.
+
+![Figure 13 – Camera trap image folder structure: study area → station (→ camera) → species.](../../images/image13.png){.sop-fig fig-alt="Figure 13 – Camera trap image folder structure: study area → station (→ camera) → species."}
+
+13. Label images with the approved species list. If an AI model is used, keep its output and version, and have a person check priority species, doubtful labels and a sample of blank images.
+14. Check the camera clock and make sure station IDs are identical in the folders and the effort sheet.
+15. Enter effort and detections into the camera trap data sheet. Keep scanned sheets, media, and station GPX and shapefiles in their folders.
+
+![Figure 14 – Tabular data folder: digital data sheet (Excel) and scanned field sheets (PDF).](../../images/image14.png){.sop-fig fig-alt="Figure 14 – Tabular data folder: digital data sheet (Excel) and scanned field sheets (PDF)."}
+
+![Figure 15 – Photo and video folder: organised camera trap images and team activity photos.](../../images/image15.png){.sop-fig fig-alt="Figure 15 – Photo and video folder: organised camera trap images and team activity photos."}
+
+![Figure 16 – Spatial data folder: GPX tracks and points, and station and grid shapefiles.](../../images/image16.png){.sop-fig fig-alt="Figure 16 – Spatial data folder: GPX tracks and points, and station and grid shapefiles."}
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Every station has installation and retrieval whiteboard photos.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Mounting too high or too close to the trail.
+- Formatting the card before the copies are checked.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

@@ -1,0 +1,62 @@
+---
+title: "NURSERY-007 Transporting and delivering seedlings"
+lang: en
+---
+
+::: doc-line
+**Document No.:** NURSERY-007 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every delivery to a planting site
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 02b
+:::
+::::::
+
+**Objective.** Get seedlings to the planting site without drying out, damage or loss.
+
+**Scope.** Preparation, loading, travel, unloading and holding.
+
+## Before you start
+
+- The field supervisor tells the nursery the block, date, species and number of seedlings needed from RESTORE-001.
+
+## Steps
+
+### Transport the seedlings
+
+1.  Transport only healthy seedlings that are ready to plant (SIAP, NURSERY-006).
+2.  Use a vehicle with baskets or sacks.
+3.  Pack seedlings well so they are not damaged on the way.
+
+![Example of a vehicle properly prepared for transporting seedlings.](images/kendangkut.jpeg){fig-align="center"}
+
+### Record
+
+4.  The nursery supervisor and restoration partner sign Form 02b (species, number, planting block ID).
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Pulling stems when loading and unloading seedlings.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description              |
+|---------|------------------|--------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP  |

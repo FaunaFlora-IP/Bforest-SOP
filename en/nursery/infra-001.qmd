@@ -1,0 +1,86 @@
+---
+title: "INFRA-001 Building the nursery and work hut"
+lang: en
+---
+
+::: doc-line
+**Document No.:** INFRA-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor (FF) and deputy supervisor (KPH); two field workers from the nearest village
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Once per nursery, before production starts
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+None
+:::
+::::::
+
+**Objective.** Build a safe and practical nursery and work hut able to produce up to 30,000 seedlings.
+
+**Scope.** Site survey, clearing and levelling, layout, work hut, shade house and germination house, inspection and handover.
+
+## Before you start
+
+- The land owner or user has signed permission for the site, water and access.
+
+## Steps
+
+### Stage 1 – Survey the site
+
+1.  Record the geographic coordinates of the building site and make sure it meets these criteria:
+    - Relatively flat; free from flood and landslide risk; and not blocked by large-crowned trees that would cut too much sunlight, so that light is optimal for nursery work.
+    - Close to a water source that is reliable all year.
+    - Easy access to the seedling transport route.
+    - Close to a local labour source (the nearest village or settlement).
+
+![Figure 1 – Nursery layout: shade house with beds, germination house, open hardening beds, work hut, water tower and supporting facilities.](../../images/image1.png){.sop-fig fig-alt="Figure 1 – Nursery layout: shade house with beds, germination house, open hardening beds, work hut, water tower and supporting facilities."}
+
+### Stage 2 – Clear and level
+
+2.  Clear shrubs, stumps and large rocks only inside the building area. No burning.
+3.  Level the area for the hut and the nursery.
+4.  Dig a temporary drain around it so that water does not pool.
+
+### Stage 3 – Mark the layout
+
+5.  Mark each building with batter boards (*bouwplank*).
+6.  Place the work hut near the access road.
+7.  Place the nursery in the brightest open spot, oriented East–West so that the posts cast little shade.
+
+### Stage 4 – Build the work hut
+
+8.  Build it on stilts with local timber: lower floor for rest and equipment, upper floor for the office, record keeping and dry seed storage.
+9.  Install windows facing the nursery, generator electricity, a toilet and a perimeter fence.
+10. Supervisors check the design, materials, progress and safety; field workers build while wearing PPE and report problems.
+
+### Stage 5 – Build the nursery house
+
+11. Use a light steel frame or another rust-resistant material.
+12. Install shade net suited to the species, secured against wind (UV plastic only where more control is needed).
+13. Make beds about 1 m wide on level ground with brick edging.
+14. Install the watering system and provide good ventilation (reduces heat, humidity and damping-off).
+15. Photograph drains and pipes before they are covered.
+
+### Stage 6 – Inspect and hand over
+
+16. Check posts and roof, drainage (no pooling) and the seed store (no leaks). Record defects in the nursery logbook.
+17. Take completion photos.
+18. Sign the Handover Report (BAST) only when all safety defects have been fixed.
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

@@ -1,0 +1,23 @@
+---
+title: "B-FOREST SOP"
+lang: en
+toc: false
+---
+
+[Baca dalam Bahasa Indonesia](../index.qmd){.lang-switch}
+
+::: {.home-head}
+![](../logo.png){.home-logo fig-alt="KPH, Fauna & Flora, B-FOREST"}
+
+[The Batang Asai Forest Restoration]{.home-sub}
+
+Standard operating procedures for restoration and biodiversity monitoring · Version 2.0 · 18 November 2026
+:::
+
+::: {.tab-hint}
+<i class="bi bi-arrow-up"></i> Please choose a section from the tabs above. On a phone, open the ☰ menu.
+:::
+
+::: {.tab-hint}
+<i class="bi bi-file-earmark-word"></i> Download the full SOP document (Word): [Bahasa Indonesia](../downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_ID_v2.0.docx) · [English](../downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_EN_v2.0.docx)
+:::

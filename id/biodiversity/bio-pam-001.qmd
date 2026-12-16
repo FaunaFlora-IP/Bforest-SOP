@@ -1,0 +1,96 @@
+---
+title: "BIO-PAM-001 Pemantauan akustik pasif"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** BIO-PAM-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Koordinator survei akustik
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap stasiun akustik
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 10 (pemasangan perekam suara)
+:::
+::::
+
+**Tujuan.** Memasang perekam AudioMoth agar merekam suara burung, primata dan satwa bersuara lain dengan andal dan menghasilkan data yang dapat dibandingkan antarstasiun dan tahun.
+
+**Ruang lingkup.** Tim dan peralatan, pengaturan, pemilihan stasiun, pemasangan, pengujian, perawatan, pengambilan dan penyimpanan data.
+
+## Sebelum mulai
+
+- Tim 2–3 orang: satu ketua (stasiun, pengaturan, data) dan asisten lapangan.
+- Peralatan: perekam AudioMoth dengan kotak pelindung tahan air, baterai AA baru, kartu microSD berlabel ID perekam, GPS, kamera saku, tali pengikat, papan tulis gulung, Form 10 dan parang.
+- Setiap AudioMoth yang akan dibawa sudah diuji semua fungsinya dan diatur dengan profil perekaman akustik (Tabel T5) memakai aplikasi konfigurasi AudioMoth.
+
+## Langkah
+
+### Tahap 1 – Pilih stasiun
+
+1. Tempatkan stasiun sesuai rancangan survei. Jaga jarak antarstasiun minimal 2 km agar satu suara tidak terekam di dua stasiun.
+
+2. Jauhkan perekam dari sumber bising tetap: sungai deras, air terjun, jalan, dan permukiman.
+
+### Tahap 2 – Pasang perekam
+
+3. Ikat perekam pada batang pohon yang kokoh, lalu catat tinggi perekam (cm).
+
+### Tahap 3 – Uji dan nyalakan
+
+4. Pastikan jam AudioMoth sudah diatur ke UTC+7 dan profil perekamannya sesuai Tabel T5.
+
+![Gambar 17 – Jadwal perekaman AudioMoth: rekam 10 menit, jeda 30 menit, selama 24 jam. Profil lengkap pada Tabel T5.](../../images/image17.png){.sop-fig fig-alt="Gambar 17 – Jadwal perekaman AudioMoth: rekam 10 menit, jeda 30 menit, selama 24 jam. Profil lengkap pada Tabel T5."}
+
+5. Uji mikrofon dengan memeriksa lampu status, lalu geser sakelar ke CUSTOM agar perekam mengikuti jadwal yang sudah dibuat.
+
+6. Tulis ID perekam, stasiun, koordinat, tanggal dan jam di papan tulis, lalu foto papan bersama perekam yang terpasang.
+
+7. Catat pemasangan di Form 10 (PASANG), termasuk nama berkas konfigurasi, dan simpan lembar kertasnya untuk dipindai.
+
+### Tahap 4 – Rawat dan ambil
+
+8. Pada setiap kunjungan, periksa perekam, ganti baterai dan kartu microSD bila perlu, dan catat di Form 10 (CEK).
+
+9. Saat pengambilan, ulangi foto papan tulis dan catat waktu kerja terakhir di Form 10 (BONGKAR). Periode tanpa bukti operasi dihitung sebagai waktu mati.
+
+### Tahap 5 – Kelola data
+
+10. Salin kartu ke dua tempat terpisah dan periksa keduanya sebelum memformat kartu. Jangan mengubah salinan mentah (NAS 00_Raw).
+
+11. Susun menurut sesi → stasiun, bersama berkas CONFIG.TXT dari kartu. Pastikan ID stasiun sama persis di folder dan Form 10.
+
+12. Hitung upaya dari jam rekaman aktif.
+
+13. Serahkan salinan data dan Form 10 yang sudah diketik kepada tim analisis. Identifikasi jenis, validasi dan indeks akustik mengikuti SOP analisis akustik.
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Upaya dihitung dari jam terverifikasi.
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Memasang dekat sungai deras atau sumber bising lain.
+- Lupa menggeser sakelar ke CUSTOM sehingga perekam tidak mengikuti jadwal.
+- Memformat kartu sebelum salinan diperiksa.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

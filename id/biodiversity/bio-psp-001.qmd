@@ -1,0 +1,142 @@
+---
+title: "BIO-PSP-001 Pemantauan vegetasi plot contoh permanen (PSP)"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** BIO-PSP-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Ketua tim FF dengan 5 asisten lapangan (pengenal jenis, dua pembuat plot, pengukur, pemasang label dan pengambil spesimen)
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Satu atau dua tahun sekali
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 08 (PSP): Lembar 1 informasi plot, Lembar 2 daftar jenis per plot
+:::
+::::
+
+**Tujuan.** Inventarisasi vegetasi dengan metode Inventarisasi Hutan Nasional (IHN 2.0) untuk hutan lahan kering, rawa dan tanaman, sebagai kajian data stok karbon dan perkembangan restorasi.
+
+**Ruang lingkup.** Inventarisasi vegetasi
+
+## Sebelum mulai
+
+- Desain plot mengikuti Petunjuk Teknis IHN 2.0 (Ditjen Planologi Kehutanan, 2025) untuk strata hutan lahan kering, rawa dan tanaman: plot lingkaran dengan subplot bersarang A, B, C dan D (Tabel T6).
+- Tim 6 orang: ketua tim dan 5 asisten: (I) pengenal jenis yang mengenal pohon dan nama lokalnya; (II) pembuat plot pembaca kompas; (III) pembuat plot pemegang meteran; (IV) pengukur diameter dan tinggi; (V) pemasang label dan pengambil spesimen yang terampil memanjat. Susunan dapat disesuaikan, tetapi pengenal jenis dan pembaca kompas harus ada.
+- Alat ukur: peta kerja, GPS (2 unit), kompas, meteran fiberglass 30 m dan 50 m, laser distance meter, pita diameter (phi-band) (2 unit) densiometer atau kamera lensa fisheye, dan binokuler.
+- Alat penanda dan koleksi: pipa PVC 2,5 inci berisi beton sepanjang 1 m, pasak besi, cat merah, plang seng kuning 40 × 30 cm, plat aluminium sekitar 6 × 3 cm, paku dan palu, flagging tape, kamera digital dengan fungsi makro, plastik spesimen sekitar 40 × 60 cm, spidol permanen, parang, papan dada, pensil dan Form 08.
+
+## Langkah
+
+### Tahap 1 – Tentukan titik plot
+
+1. Pilih lokasi yang mewakili tipe lahannya secara acak menggunakan analisis spasial, bukan bagian blok yang paling baik atau paling buruk.
+
+2. Satu PSP adalah satu plot lingkaran (setara Plot P pada klaster IHN). Bila lahan cukup luas, tambahkan Plot U (100 m ke utara) dan Plot T (100 m ke timur) sehingga menjadi klaster IHN lengkap.
+
+3. Rekam koordinat tepat di pusat plot dengan GPS dan beri nama titik sesuai ID PSP (Tabel T3).
+
+### Tahap 2 – Buat dan tandai plot
+
+4. Tanam pipa PVC 2,5 inci berisi beton sepanjang 1 m di pusat plot (0,6 m di dalam tanah, 0,4 m di atas). Cat merah bagian atasnya lalu tulis ID PSP
+
+5. Dari pusat plot, pembaca kompas menembak arah utara, timur, selatan dan barat. Pemegang meteran menarik meteran ke setiap arah dan menandai batas subplot A (1 m), subplot B (5 m), C (15 m) dan D (25 m) dengan flagging tape. Ukur setiap radius sebagai jarak datar.
+
+6. Ketepatan batas plot bergantung pada pembacaan kompas. Baca kompas dengan teliti, dan ketua tim memeriksa setiap arah sebelum meteran ditarik.
+
+7. Pasang plang seng kuning 40 × 30 cm pada pohon terdekat dengan pusat plot: ID PSP (Tabel T3), desa, koordinat dan tanggal pembuatan plot.
+
+![Gambar 18 – Desain plot PSP menurut IHN 2.0 untuk hutan lahan kering, rawa dan tanaman: plot lingkaran dengan subplot bersarang A, B, C dan D. Diadaptasi dari Petunjuk Teknis IHN 2.0 (2025).](../../images/image18.png){.sop-fig fig-alt="Gambar 18 – Desain plot PSP menurut IHN 2.0 untuk hutan lahan kering, rawa dan tanaman: plot lingkaran dengan subplot bersarang A, B, C dan D. Diadaptasi dari Petunjuk Teknis IHN 2.0 (2025)."}
+
+### Tahap 3 – Catat informasi plot dan rona lingkungan (Form 08, Lembar 1)
+
+8. Catat ID PSP, desa, tanggal dan nama tim.
+
+9. Catat koordinat pusat plot dan akurasi GPS
+
+10. Catat kelas penutupan lahan, tipe hutan atau penggunaan lahan, proporsi plot dalam kelas itu, kerapatan tajuk, struktur vertikal tajuk, tanda kebakaran dan gangguan, dengan kode pada Tabel T7.
+
+11. Catat rona lingkungan: sumber air (ada atau tidak, dan jaraknya dari plot), jenis tanah, genangan (tidak, temporer atau permanen), serta gangguan lain yang memengaruhi hutan, seperti bekas pembalakan atau kebakaran.
+
+12. Ukur kondisi lingkungan di pusat plot sekali per kunjungan: tutupan gulma (%), kelembapan tanah (%), pH tanah, suhu udara (°C), intensitas cahaya (lux) dan kelembapan udara (%), dengan alat yang sama seperti Form 03.
+
+13. Ukur tutupan tajuk (%) dengan densiometer atau kamera lensa fisheye di pusat plot
+
+14. Dari pusat plot, foto ke utara, timur, selatan dan barat dengan kamera mendatar setinggi mata, dan satu foto tegak ke atas (kanopi). Foto ini juga menjadi titik foto tetap PSP; beri nama berkas sesuai Tabel T3.
+
+### Tahap 4 – Catat regenerasi (subplot A)
+
+15. Kerjakan subplot A sebelum kegiatan lain agar semai tidak terinjak.
+
+16. Di setiap subplot A, catat setiap jenis tumbuhan berkayu dengan DBH di bawah 5 cm dan tinggi minimal 10 cm, beserta jumlah individunya, di Lembar 2 (kolom Subplot = A).
+
+### Tahap 5 – Ukur pohon hidup dan mati (subplot B, C dan D)
+
+17. Mulai dari pusat plot, bergerak ke utara lalu searah jarum jam. Ukur pohon sesuai subplotnya, berdasarkan jarak datar dari pusat plot: DBH 5–19,9 cm dalam radius 5 m, DBH 20–39,9 cm dalam radius 15 m, dan DBH 40 cm atau lebih dalam radius 25 m (Tabel T6).
+
+18. Pohon diukur bila titik pusat batangnya, atau lebih dari 50% batangnya, berada di dalam subplot. Pohon yang tepat di batas diukur berselang-seling. Pohon yang lebih kecil daripada batas DBH subplot tempatnya berdiri tidak diukur.
+
+19. Beri label setiap pohon hidup dan mati dengan nomor urut di dalam plot: \<ID PSP\>-\<nn\>, misalnya PSP-MP-1-01 (Tabel T3), memakai plat aluminium sekitar 6 × 3 cm. Paku label di bawah titik ukur, menghadap pusat plot, dengan paku tersisa 2–3 cm di luar batang. Label yang hilang diganti dengan nomor yang sama.
+
+20. Untuk setiap pohon catat di Lembar 2: nomor label, nama lokal dan ilmiah, status 1–5 (Tabel T7), DBH (cm, satu desimal), jarak datar (m) dan azimut (°) dari pusat plot.
+
+21. Ukur DBH dengan pita diameter pada 1,3 m dari tanah. Untuk tanah miring, pohon miring, batang cacat, banir atau akar tunjang, pohon bercabang, pohon tumbang dan batang berliana, pakai titik ukur pada Tabel T8.
+
+22. Ukur tinggi total dan tinggi bebas cabang dengan laser distance meter. Bila laser tidak dapat mencapai puncak tajuk karena terhalang, bidik titik tertinggi yang terlihat, tambahkan taksiran sisa tinggi sampai puncak, dan tulis "taksiran" di keterangan.
+
+23. Jenis yang belum diketahui: catat nama lokal atau takson terdekat (misalnya Fabaceae, Shorea sp.) dan tanyakan jenisnya kepada warga (Tabel T7).
+
+24. Ambil spesimen setiap jenis yang belum pasti: ranting berdaun, bunga, buah dan ciri khusus seperti damar. Bila sulit, ambil minimal 3 lembar daun serasah yang masih utuh dan benar dari pohon itu (pastikan dengan binokuler), tulis nomor pohon dengan spidol, dan simpan di plastik spesimen. Catat ciri khas (getah, damar, duri) di keterangan Lembar 2.
+
+25. Foto karakter jenis: batang utama, daun hidup dan percabangannya, takikan batang (kulit luar, kulit dalam, getah), bunga atau buah dengan pembanding ukuran, dan ciri khusus. Nama berkas mengikuti Tabel T3.
+
+### Tahap 6 – Periksa mutu
+
+26. Sebelum meninggalkan plot, pastikan setiap label dari kunjungan sebelumnya memiliki satu baris di Lembar 2, tidak ada pohon yang terlewat atau tercatat dua kali, dan pohon mati tetap dicatat dengan labelnya.
+
+### Tahap 7 – Masukkan dan simpan data
+
+27. Ketik Form 08 ke templat Excel Form 08 PSP (Lembar 1 dan Lembar 2) lalu unggah ke dasbor (Data Upload).
+
+28. Pindai Form 08 dan simpan bersama foto di NAS 03_RESTORATION/05_PSP/\<desa\>/\<ID PSP\>/ dengan nama berkas sesuai Tabel T3. Data mentah tidak diubah; koreksi ditulis di kolom keterangan beserta alasannya.
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Setiap jenis yang belum pasti memiliki spesimen atau foto karakter.
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Memindahkan plot tanpa alasan atau tanpa mencatatnya, atau memilih lokasi yang paling bagus.
+- Memakai jarak miring, bukan jarak datar, di lereng.
+- Mengukur pohon kecil di subplot C atau D.
+- Mengukur DBH di ketinggian yang berbeda antarkunjungan.
+- Memotong liana yang melilit titik ukur DBH.
+- Menginjak subplot A sebelum regenerasi dicatat.
+- Merawat, menyiangi atau menyulam PSP berbeda dari bagian blok lainnya.
+- Menghapus pohon mati dari data.
+:::
+
+::: {.sop-box .stop}
+[Hentikan dan tahan bila]{.k}
+
+- Pusat plot hilang dan letaknya tidak dapat dipastikan: laporkan kepada koordinator; jangan menebak letak plot.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

@@ -1,0 +1,104 @@
+---
+title: "RESTORE-002 Penanaman"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** RESTORE-002 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas penanaman lapangan, bersama mitra restorasi (anggota LPHD)
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap blok yang sudah mendapatkan persetujuan, di awal musim hujan
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 03; Form 02b; Form 07 (hanya bila memakai pupuk alami)
+:::
+::::
+
+**Tujuan.** Menanam bibit sehat dengan benar dan dengan gangguan sekecil mungkin, agar persen hidup tinggi dan tajuk cepat menutup.
+
+## Sebelum mulai
+
+- Blok tanam sudah mendapatkan persetujuan dan batasnya sudah ditelusuri bersama mitra restorasi.
+
+**Tabel T2 – Desain tanam**
+
+| **Butir** | **Non-hutan (tutupan \<15%)** | **Terdegradasi (15–65%)** |
+|----|----|----|
+| Jarak tanam | 4 × 4 m | 4 × 4 m |
+| Komposisi | Pionir 40%, MPTS 30%, kayu hutan 20%, RTE 10% | MPTS 50%, kayu hutan 30%, RTE 20% |
+| Target | Minimal 625 batang/ha | Minimal 625 batang/ha |
+
+## Langkah
+
+### Tahap 1 – Siapkan lahan
+
+1. Telusuri blok bersama mitra restorasi, lalu pasang ajir bambu setinggi 1–1,5 m di setiap lubang tanam. Di lahan terdegradasi, ajir hanya dipasang di celah. Tidak ada pohon asli yang ditebang untuk membuat jarak tanam.
+
+2. Bersihkan vegetasi secara manual hanya dalam radius 1 m dari setiap ajir, dan biarkan hasil tebasan di lokasi. Tidak membakar dan tidak membersihkan menyeluruh.
+
+3. Gali lubang 30 × 30 × 30 cm, atau 40 × 40 × 40 cm di tanah keras.
+
+4. Hanya di blok kurang subur yang dikonfirmasi oleh botanis, lubang tanam boleh dicampur dengan pupuk alami atau pupuk kandang lalu catat jumlah yang dipakai di Form 07.
+
+### Tahap 2 – Tanam
+
+5. Tanam saat tanah lembap, dengan jenis tercampur dan RTE tersebar. Tidak boleh ada blok tanam yang hanya ditanam oleh kelompok satu jenis.
+
+6. Lepas polibag seluruhnya tanpa merusak akar, lalu masukkan ke wadah polibag.
+
+7. Tegakkan bibit dengan leher akar sejajar tanah. Timbun dengan tanah atas dulu, lalu tanah bawah, dan tekan perlahan. Ikat longgar ke ajir.
+
+8. Beri mulsa organik sekitar 5 cm (10–15 cm di musim kemarau), berjarak 10 cm dari batang.
+
+### Tahap 3 – Catat di Form 03 (satu lembar per blok)
+
+9. Tanah dan lingkungan dicatat sekali di tengah blok: kesuburan, kelembapan tanah, pH, suhu, lux dan kelembapan udara.
+
+10. Isi form: satu baris per jenis, berisi tanggal, nama lokal dan ilmiah, kategori, jumlah ditanam, dan ASLI atau SULAMAN.
+
+11. Akhir hari: jumlah hidup yang diterima di Form 02b harus sama dengan jumlah ditanam di Form 03 ditambah bibit yang dibawa kembali. Tulis selisihnya di keterangan.
+
+### Tahap 4 – Ambil foto dari titik tetap
+
+12. Ambil foto dari titik tetap, kemudian pengawas dan mitra restorasi menandatangani Form 03, lalu blok diserahkan ke mitra restorasi untuk pemeliharaan dan pemantauan
+
+::: {.sop-box .note}
+[Catatan]{.k}
+
+- Jangan menanam saat musim kemarau panjang.
+:::
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Total batang tertanam minimal 625 batang/ha di setiap blok tanam, dengan komposisi sesuai Tabel T2.
+- Tidak ada polibag di tanah, tidak ada pembakaran dan tidak ada pembersihan menyeluruh.
+- Jumlah di Form 03 sama dengan Form 02b, atau selisihnya dijelaskan.
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Polibag tidak dilepas.
+- Membersihkan seluruh blok.
+- Menanam terlalu dalam atau terlalu dangkal.
+- Mulsa menyentuh batang.
+- Menanam pionir di bawah naungan berat.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

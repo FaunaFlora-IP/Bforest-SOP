@@ -1,0 +1,97 @@
+---
+title: "INFRA-001 Pembangunan persemaian dan pondok kerja"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** INFRA-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian (FF) dan wakil pengawas (KPH); dua pekerja lapangan dari desa terdekat
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Sekali per persemaian, sebelum produksi dimulai
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Tidak ada
+:::
+::::
+
+**Tujuan.** Membangun persemaian dan pondok kerja yang aman dan praktis untuk menghasilkan hingga 30.000 bibit.
+
+**Ruang lingkup.** Survei lokasi, pembersihan dan perataan, tata letak, pondok kerja, rumah naungan dan rumah semai, pemeriksaan dan serah terima.
+
+## Sebelum mulai
+
+- Pemilik atau pengguna lahan sudah menandatangani izin lokasi, air dan akses
+
+## Langkah
+
+### Tahap 1 – Survei lokasi
+
+1. Catat koordinat geografis lokasi bangunan dan pastikan lokasi memenuhi kriteria berikut:
+
+   - Topografi relatif datar; bebas dari risiko banjir dan longsor; dan tidak terhalang pohon bertajuk besar yang dapat terlalu mengurangi sinar matahari sehingga intensitas cahaya optimal untuk kegiatan persemaian.
+   - Dekat sumber air yang andal sepanjang tahun
+   - Memiliki akses yang mudah ke jalur pengangkutan bibit.
+   - Dekat dengan sumber tenaga kerja setempat (desa atau permukiman terdekat).
+
+![Gambar 1 – Tata letak persemaian: rumah naungan dengan bedeng, rumah semai, bedeng pengerasan terbuka, pondok kerja, menara air dan fasilitas pendukung.](../../images/image1.png){.sop-fig fig-alt="Gambar 1 – Tata letak persemaian: rumah naungan dengan bedeng, rumah semai, bedeng pengerasan terbuka, pondok kerja, menara air dan fasilitas pendukung."}
+
+### Tahap 2 – Bersihkan dan ratakan
+
+2. Bersihkan semak, tunggul dan batu besar hanya di dalam area bangunan. Tidak membakar.
+
+3. Ratakan area untuk pondok dan persemaian.
+
+4. Gali saluran sementara di sekeliling agar air tidak menggenang.
+
+### Tahap 3 – Tandai tata letak
+
+5. Tandai setiap bangunan dengan *bouwplank*.
+
+6. Tempatkan pondok kerja di dekat jalan akses.
+
+7. Tempatkan persemaian di tempat terbuka paling terang, menghadap Timur–Barat agar tiang tidak banyak menaungi.
+
+### Tahap 4 – Bangun pondok kerja
+
+8. Bangun panggung dengan kayu lokal: lantai bawah untuk istirahat dan peralatan, lantai atas untuk kantor, pencatatan dan gudang benih kering.
+
+9. Pasang jendela menghadap persemaian, listrik genset, toilet dan pagar keliling.
+
+10. Pengawas memeriksa desain, bahan, kemajuan dan keselamatan; pekerja lapangan membangun dengan APD dan melaporkan masalah.
+
+### Tahap 5 – Bangun rumah persemaian
+
+11. Gunakan rangka baja ringan atau bahan lain yang tahan karat.
+
+12. Pasang paranet sesuai jenis, kuat terhadap angin (plastik UV hanya bila perlu kontrol lebih).
+
+13. Buat bedeng selebar sekitar 1 m di atas tanah rata dengan batas bata.
+
+14. Pasang sistem penyiraman dan sediakan ventilasi yang baik (mengurangi panas, kelembapan dan rebah semai).
+
+15. Foto saluran air dan pipa sebelum ditutup.
+
+### Tahap 6 – Periksa dan serah terima
+
+16. Periksa tiang dan atap, drainase (tidak ada genangan) dan gudang benih (tidak bocor). Catat kerusakan di logbook persemaian.
+
+17. Ambil foto penyelesaian
+
+18. Tandatangani Berita Acara Serah Terima (BAST) hanya bila semua kerusakan keselamatan sudah diperbaiki.
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

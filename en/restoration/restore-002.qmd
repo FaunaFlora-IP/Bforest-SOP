@@ -1,0 +1,98 @@
+---
+title: "RESTORE-002 Planting"
+lang: en
+---
+
+::: doc-line
+**Document No.:** RESTORE-002 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Field planting supervisor, with restoration partners (LPHD members)
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every approved block, at the start of the rainy season
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 03; Form 02b; Form 07 (only if natural fertiliser is used)
+:::
+::::::
+
+**Objective.** Plant healthy seedlings correctly and with as little disturbance as possible, for high survival and fast canopy closure.
+
+## Before you start
+
+- The planting block is approved and its boundary has been walked with the restoration partner.
+
+**Table T2 – Planting design**
+
+| **Item** | **Non-forest (cover \<15%)** | **Degraded (15–65%)** |
+|------------------------|------------------------|------------------------|
+| Spacing | 4 × 4 m | 4 × 4 m |
+| Composition | Pioneer 40%, MPTS 30%, forest timber 20%, RTE 10% | MPTS 50%, forest timber 30%, RTE 20% |
+| Target | At least 625 stems/ha | At least 625 stems/ha |
+
+## Steps
+
+### Stage 1 – Prepare the land
+
+1.  Walk the block with the restoration partner, then set a 1–1.5 m bamboo stake at every planting hole. On degraded land, stake only the gaps. No native tree is felled to make spacing.
+2.  Clear vegetation by hand only within a 1 m radius of each stake, and leave the cuttings on site. No burning and no clear-cutting.
+3.  Dig holes of 30 × 30 × 30 cm, or 40 × 40 × 40 cm in hard soil.
+4.  Only in infertile blocks confirmed by a botanist, planting holes may be mixed with natural fertiliser or animal manure; record the amount used on Form 07.
+
+### Stage 2 – Plant
+
+5.  Plant when the soil is moist, with species mixed and RTE spread out. No planting block may be planted with a single-species group only.
+6.  Remove the polybag completely without damaging the roots, then put it in the polybag container.
+7.  Set the seedling upright with its root collar level with the ground. Backfill with topsoil first, then subsoil, and press gently. Tie loosely to the stake.
+8.  Apply about 5 cm of organic mulch (10–15 cm in the dry season), kept 10 cm away from the stem.
+
+### Stage 3 – Record on Form 03 (one sheet per block)
+
+9.  Soil and environment are recorded once at the centre of the block: fertility, soil moisture, pH, temperature, lux and air humidity.
+10. Fill in the form: one row per species, with date, local and scientific name, category, number planted, and ASLI (original) or SULAMAN (replacement).
+11. End of day: the number of live seedlings received on Form 02b must equal the number planted on Form 03 plus seedlings taken back. Write any difference under remarks.
+
+### Stage 4 – Take photos from the fixed point
+
+12. Take photos from the fixed point, then the supervisor and restoration partner sign Form 03, and the block is handed over to the restoration partner for maintenance and monitoring.
+
+::: {.sop-box .note}
+[Note]{.k}
+
+- Do not plant during a long dry season.
+:::
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Total stems planted are at least 625 stems/ha in every planting block, with the composition in Table T2.
+- No polybags on the ground, no burning and no clear-cutting.
+- Numbers on Form 03 match Form 02b, or the difference is explained.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Polybag not removed.
+- Clearing the whole block.
+- Planting too deep or too shallow.
+- Mulch touching the stem.
+- Planting pioneers under heavy shade.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

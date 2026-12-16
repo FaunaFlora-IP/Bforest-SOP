@@ -1,0 +1,101 @@
+---
+title: "NURSERY-004 Collecting and recovering wildings"
+lang: en
+---
+
+::: doc-line
+**Document No.:** NURSERY-004 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every collection
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 01
+:::
+::::::
+
+**Objective.** Collect natural seedlings without harming natural regeneration, and help them recover from the stress of being moved.
+
+**Scope.** Selection, lifting, sorting, root and leaf treatment, potting and acclimatisation.
+
+## Before you start
+
+- Obtain approval from the LPHD for the collection site.
+- Polybags filled with growing medium are ready at the nursery before collection.
+
+## Steps
+
+### Stage 1 – Prepare the team
+
+1.  The nursery supervisor briefs the team on the location, target species and numbers, tasks and safety.
+2.  Take a small hoe, hand trowel, machete, sharp clean pruning shears, baskets, sacks or plastic to wrap roots, a sprayer and labels.
+
+### Stage 2 – Select
+
+3.  Choose healthy wildings 20–50 cm tall with a straight stem, active shoot and good crown.
+4.  Avoid wildings that are too young or too old, growing on rock, or with a deep taproot.
+5.  Take no more than 20–30% of the wildings of one species in one patch; leave the rest to regenerate.
+
+### Stage 3 – Lift
+
+6.  Dig around the wilding and lift it with its soil ball. Do not pull it out by the stem.
+7.  Keep wildings in the shade.
+
+### Stage 4 – Sort
+
+8.  Set aside wildings with damaged stems or roots, severe wilting, pests or disease.
+
+### Stage 5 – Treat the roots
+
+9.  Carefully clean off excess soil.
+10. Cut only damaged, rotten or broken roots and any taproot longer than the polybag; keep healthy side roots and root hairs.
+
+### Stage 6 – Reduce the leaves
+
+11. Reduce leaf area by about 50–75% according to leaf size; remove old and damaged leaves first.
+12. Do not remove all the leaves.
+
+### Stage 7 – Pot into polybags
+
+13. Make a hole large enough for the roots in moist medium.
+14. Set the wilding upright with its roots in a natural position (not J-shaped), root collar level with the medium surface.
+15. Firm the medium gently and water until evenly moist.
+
+### Stage 8 – Recovery cover
+
+16. Put wildings under a closed clear or UV plastic cover, protected from wind and direct sun, for 2–4 weeks.
+17. Open it only to inspect or water.
+
+### Stage 9 – Acclimatise and move to shaded beds
+
+18. When new shoots, green leaves and a firm stem appear, open the cover gradually over several days, then move to the shaded beds.
+19. Record on Form 01 only the seedlings that recovered and were moved to the shaded beds. Wildings that were collected, potted or died under the cover are not recorded.
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Pulling wildings out by the stem.
+- Leaving roots or new wildings in the sun.
+- Removing all the leaves.
+- Planting too deep.
+- Stacking wildings during transport.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

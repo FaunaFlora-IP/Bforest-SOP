@@ -1,0 +1,116 @@
+---
+title: "RESTORE-003 Pemeliharaan, pemantauan dan penyulaman"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** RESTORE-003 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Mitra restorasi (anggota LPHD yang mengerjakan blok); tim lapangan FF untuk pengawasan
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Mitra restorasi: setiap bulan. FF: setiap blok minimal setiap 3 bulan
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 04 (hitungan bulanan mitra restorasi, dikirim lewat WhatsApp, dan validasi FF); Form 03 (sulaman)
+:::
+::::
+
+**Tujuan.** Menjaga tanaman tetap hidup dan tumbuh selama dua tahun pertama, mengukur persen hidup dan kesehatan terhadap target, dan mengganti yang hilang.
+
+**Ruang lingkup.** Pemeliharaan (penyiangan, mulsa, penyiraman, perlindungan), pemantauan dan penyulaman.
+
+## Sebelum mulai
+
+- Blok sudah diserahterimakan setelah tanam beserta daftar tanam Form 03.
+- Setiap blok memiliki mitra restorasi yang ditunjuk dan memegang kontak WhatsApp tim lapangan FF.
+
+## Langkah
+
+### Tahap 1 – Rencana kunjungan dan hitungan
+
+| **Bulan setelah tanam** | **Kunjungan pemeliharaan** | **Hitungan mitra restorasi (Form 04, WhatsApp)** | **Kunjungan dan validasi FF (Form 04)** |
+|----|----|----|----|
+| 1–6 | Setiap bulan | Setiap bulan | Minimal setiap 3 bulan (B3, B6) |
+| 7–24 | Setiap 2–3 bulan, sesuai pertumbuhan gulma | Setiap 3 bulan | Minimal setiap 3 bulan |
+| Lebih dari 24 | Sesuai hasil pemantauan dan kondisi lapangan | Setiap 3 bulan | Minimal setiap 3 bulan |
+
+1. Tambahkan kunjungan setelah serangan hama, gulma lebat, kemarau, banjir atau kerusakan lain.
+
+### Tahap 2 – Siangi (setiap kunjungan)
+
+2. Siangi lingkaran berjari-jari 1 m di sekeliling setiap tanaman pada setiap kunjungan, dengan tangan atau dibabat dekat permukaan tanah, tanpa membuat tanah terbuka. Buang rumput, pakis dan tumbuhan merambat, terutama alang-alang.
+
+3. Bila rumput lebat (misalnya alang-alang lebih tinggi daripada bibit), babat juga jalur selebar sekitar 1 m sepanjang baris tanam di antara lingkaran; biarkan potongan rumput di tanah sebagai mulsa.
+
+### Tahap 3 – Catat kunjungan
+
+4. Catat setiap kunjungan di logbook lapangan (halaman pemeliharaan): tanggal, ID blok, tim, kegiatan, jumlah tanaman ditangani, masalah, tindakan dan tindak lanjut.
+
+### Tahap 4 – Hitungan bulanan oleh mitra restorasi
+
+5. Setiap bulan, telusuri seluruh blok dan hitung batang hidup dan batang mati setiap jenis, di Form 04 (jenis hitungan: hitungan bulanan mitra restorasi).
+
+6. Kirim angkanya lewat WhatsApp ke tim lapangan FF: ID blok, tanggal, dan untuk setiap jenis jumlah batang hidup dan mati (foto halaman Form 04 sudah cukup). Batang mati dan hilang adalah kebutuhan sulaman.
+
+7. Tim lapangan FF menyimpan laporan WhatsApp setiap bulan bersama catatan blok (ekspor atau tangkapan layar).
+
+### Tahap 5 – Pengawasan dan validasi FF (minimal setiap 3 bulan)
+
+8. Kunjungi setiap blok minimal setiap 3 bulan. Periksa pemeliharaan dan hitung semua batang per jenis bersama mitra restorasi di Form 04 (jenis hitungan: validasi FF). Tulis hitungan WhatsApp terakhir mitra restorasi di kolom Keterangan untuk setiap jenis.
+
+9. Bandingkan hitungan dengan laporan WhatsApp terakhir mitra restorasi. Bila berbeda, periksa bersama dan sepakati angka yang benar.
+
+### Tahap 6 – Pasang titik foto
+
+10. Gunakan titik foto tetap (FPP) yang dibuat saat peninjauan lokasi (RESTORE-001: satu per kelas tutupan lahan di setiap blok). Tambahkan bila sebuah blok belum memilikinya, di tempat yang mudah dijangkau, representatif dan kecil kemungkinan terganggu.
+
+11. Tandai dengan tiang PVC, patok beton atau patok besi berlabel ID FPP (Tabel T3), ID blok dan tanggal. Catat GPS dan arah kompas di logbook lapangan (daftar foto).
+
+### Tahap 7 – Ambil foto
+
+12. Berdiri di patok. Pegang kamera setinggi 1,5 m dengan arah, panjang fokus dan zoom yang sama setiap kali.
+
+13. Foto ke utara (0°), timur (90°), selatan (180°) dan barat (270°) dengan kamera mendatar, dan tegak ke atas (90°, kanopi), seperti saat peninjauan lokasi (RESTORE-001).
+
+14. Catat tanggal, jam, cuaca, fotografer dan ID FPP. Beri nama berkas \<ID FPP\>\_\<arah\>\_\<dd-mm-yyyy\> dengan arah N, E, S, W atau UP (Tabel T3).
+
+15. Ulangi segera setelah tanam, setiap 3 bulan di tahun 1, setiap 6 bulan sesudahnya, dan setelah kebakaran, banjir atau badai.
+
+### Tahap 8 – Sulam
+
+16. Ganti tanaman mati, hilang atau rusak permanen di awal musim hujan atau pada kunjungan berikutnya, dengan jenis yang sama bila memungkinkan, menjaga proporsi MPTS, kayu hutan dan RTE.
+
+17. Catat sulaman di Form 03 dengan Tanam = SULAMAN dan jumlahnya per jenis.
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Setiap blok mengirim hitungan lewat WhatsApp setiap bulan (Form 04).
+- FF memvalidasi setiap blok minimal setiap 3 bulan (Form 04).
+- Persen hidup 90% atau lebih pada bulan ke-3 dan 80% atau lebih pada bulan ke-12.
+- Setiap tanaman memiliki lingkaran bersih 1 m setelah setiap kunjungan; tanpa herbisida dan tanpa pembakaran.
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Menghitung sulaman sebagai tanaman asli.
+- Menyiangi berlebihan sampai tanah terbuka.
+- Membabat bibit yang tersembunyi di rumput tinggi.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

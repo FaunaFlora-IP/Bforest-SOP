@@ -1,0 +1,123 @@
+---
+title: "BIO-PSP-001 Permanent sample plot (PSP) vegetation monitoring"
+lang: en
+---
+
+::: doc-line
+**Document No.:** BIO-PSP-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+FF team leader with 5 field assistants (species identifier, two plot makers, measurer, labeller and specimen collector)
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Once every one or two years
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 08 (PSP): Sheet 1 plot information, Sheet 2 species list per plot
+:::
+::::::
+
+**Objective.** Inventory vegetation using the National Forest Inventory method (IHN 2.0) for dryland, swamp and plantation forest, to assess carbon stock data and restoration progress.
+
+**Scope.** Vegetation inventory.
+
+## Before you start
+
+- Plot design follows the IHN 2.0 Technical Guidelines (Directorate General of Forestry Planning, 2025) for the dryland, swamp and plantation forest strata: a circular plot with nested subplots A, B, C and D (Table T6).
+- A team of 6: team leader and 5 assistants: (I) species identifier who knows the trees and their local names; (II) plot maker who reads the compass; (III) plot maker who holds the measuring tape; (IV) diameter and height measurer; (V) labeller and specimen collector skilled at climbing. The arrangement can be adjusted, but the species identifier and compass reader are essential.
+- Measuring tools: work map, GPS (2 units), compass, 30 m and 50 m fibreglass tapes, laser distance meter, diameter tape (phi band) (2 units), densiometer or fisheye lens camera, and binoculars.
+- Marking and collecting tools: 1 m long 2.5 inch PVC pipe filled with concrete, iron pegs, red paint, 40 × 30 cm yellow zinc sign, aluminium plates of about 6 × 3 cm, nails and hammer, flagging tape, digital camera with macro function, specimen bags of about 40 × 60 cm, permanent marker, machete, clipboard, pencil and Form 08.
+
+## Steps
+
+### Stage 1 – Set the plot point
+
+1.  Choose a location that represents its land type at random using spatial analysis, not the best or worst part of the block.
+2.  One PSP is one circular plot (equivalent to Plot P of an IHN cluster). If the land is large enough, add Plot U (100 m north) and Plot T (100 m east) to make a full IHN cluster.
+3.  Record the exact coordinates of the plot centre with GPS and name the point with the PSP ID (Table T3).
+
+### Stage 2 – Make and mark the plot
+
+4.  Set a 1 m long 2.5 inch PVC pipe filled with concrete at the plot centre (0.6 m below ground, 0.4 m above). Paint the top red and write the PSP ID.
+5.  From the plot centre, the compass reader sights north, east, south and west. The tape holder pulls the tape in each direction and marks the boundaries of subplot A (1 m), B (5 m), C (15 m) and D (25 m) with flagging tape. Measure every radius as horizontal distance.
+6.  Plot boundary accuracy depends on the compass reading. Read the compass carefully, and the team leader checks each bearing before the tape is pulled.
+7.  Fix the 40 × 30 cm yellow zinc sign on the tree nearest the plot centre: PSP ID (Table T3), village, coordinates and date the plot was made.
+
+![Figure 18 – PSP design under IHN 2.0 for dryland, swamp and plantation forest: circular plot with nested subplots A, B, C and D. Adapted from the IHN 2.0 Technical Guidelines (2025).](../../images/image18.png){.sop-fig fig-alt="Figure 18 – PSP design under IHN 2.0 for dryland, swamp and plantation forest: circular plot with nested subplots A, B, C and D. Adapted from the IHN 2.0 Technical Guidelines (2025)."}
+
+### Stage 3 – Record plot and environmental information (Form 08, Sheet 1)
+
+8.  Record PSP ID, village, date and team names.
+9.  Record the plot centre coordinates and GPS accuracy.
+10. Record land cover class, forest type or land use, proportion of the plot in that class, canopy density, vertical canopy structure, signs of fire and disturbance, using the codes in Table T7.
+11. Record the environmental setting: water source (present or not, and distance from the plot), soil type, inundation (none, temporary or permanent), and other disturbances affecting the forest, such as past logging or fire.
+12. Measure conditions at the plot centre once per visit: weed cover (%), soil moisture (%), soil pH, air temperature (°C), light intensity (lux) and air humidity (%), with the same instruments as for Form 03.
+13. Measure canopy cover (%) with a densiometer or fisheye lens camera at the plot centre.
+14. From the plot centre, photograph north, east, south and west with the camera level at eye height, and one photo straight up (canopy). These photos are also the fixed photo point of the PSP; name files following Table T3.
+
+### Stage 4 – Record regeneration (subplot A)
+
+15. Do subplot A before any other work so that seedlings are not trampled.
+16. In every subplot A, record every woody plant species with DBH below 5 cm and height at least 10 cm, with the number of individuals, on Sheet 2 (Subplot column = A).
+
+### Stage 5 – Measure live and dead trees (subplots B, C and D)
+
+17. Start from the plot centre, move north then clockwise. Measure trees according to their subplot, based on horizontal distance from the plot centre: DBH 5–19.9 cm within 5 m radius, DBH 20–39.9 cm within 15 m radius, and DBH 40 cm or more within 25 m radius (Table T6).
+18. A tree is measured if the centre of its stem, or more than 50% of its stem, is inside the subplot. Trees exactly on the boundary are measured alternately. Trees smaller than the DBH limit of the subplot where they stand are not measured.
+19. Label every live and dead tree with a sequence number within the plot: \<PSP ID\>-\<nn\>, e.g. PSP-MP-1-01 (Table T3), using an aluminium plate of about 6 × 3 cm. Nail the label below the measurement point, facing the plot centre, leaving 2–3 cm of nail outside the stem. A lost label is replaced with the same number.
+20. For every tree record on Sheet 2: label number, local and scientific name, status 1–5 (Table T7), DBH (cm, one decimal), horizontal distance (m) and azimuth (°) from the plot centre.
+21. Measure DBH with a diameter tape at 1.3 m above ground. For sloping ground, leaning trees, deformed stems, buttresses or stilt roots, forked trees, fallen trees and stems with lianas, use the measurement points in Table T8.
+22. Measure total height and clear bole height with the laser distance meter. If the laser cannot reach the crown top because it is blocked, aim at the highest visible point, add an estimate of the remaining height to the top, and write "taksiran" (estimate) under remarks.
+23. Unknown species: record the local name or nearest taxon (e.g. Fabaceae, Shorea sp.) and ask local people what the species is (Table T7).
+24. Collect a specimen of every uncertain species: leafy twigs, flowers, fruit and special features such as resin. If this is difficult, take at least 3 intact fallen leaves that truly come from that tree (confirm with binoculars), write the tree number with a marker, and keep them in a specimen bag. Record distinctive features (latex, resin, thorns) in the Sheet 2 remarks.
+25. Photograph species characters: main stem, live leaves and their branching, a slash on the stem (outer bark, inner bark, latex), flowers or fruit with a size reference, and special features. File names follow Table T3.
+
+### Stage 6 – Check quality
+
+26. Before leaving the plot, make sure every label from the previous visit has a row on Sheet 2, no tree is missed or recorded twice, and dead trees are still recorded with their labels.
+
+### Stage 7 – Enter and store the data
+
+27. Type Form 08 into the Form 08 PSP Excel template (Sheet 1 and Sheet 2), then upload it to the dashboard (Data Upload).
+28. Scan Form 08 and store it with the photos on the NAS at 03_RESTORATION/05_PSP/\<village\>/\<PSP ID\>/ with file names following Table T3. Raw data are not altered; corrections are written in the remarks column with the reason.
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Every uncertain species has a specimen or character photos.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Moving a plot without a reason or without recording it, or choosing the best-looking location.
+- Using slope distance instead of horizontal distance on slopes.
+- Measuring small trees in subplot C or D.
+- Measuring DBH at a different height between visits.
+- Cutting lianas wrapped around the DBH measurement point.
+- Trampling subplot A before regeneration is recorded.
+- Maintaining, weeding or replanting the PSP differently from the rest of the block.
+- Deleting dead trees from the data.
+:::
+
+::: {.sop-box .stop}
+[Stop and hold if]{.k}
+
+- The plot centre is lost and its position cannot be confirmed: report to the coordinator; do not guess the plot position.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description              |
+|---------|------------------|--------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP  |

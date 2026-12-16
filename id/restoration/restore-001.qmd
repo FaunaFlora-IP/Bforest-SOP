@@ -1,0 +1,123 @@
+---
+title: "RESTORE-001 Pemilihan lokasi penanaman"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** RESTORE-001 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Koordinator restorasi bersama petugas GIS dan pendamping masyarakat
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Setiap calon blok tanam, sebelum bibit dialokasikan
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 05
+:::
+::::
+
+**Tujuan.** Menstandarkan tata cara pemilihan lokasi penanaman di lapangan.
+
+**Ruang lingkup.** Identifikasi anggota LPHD yang akan menanam dan merawat setiap blok, peninjauan lokasi, titik foto tetap, keputusan tanam dan preskripsi blok.
+
+## Langkah
+
+### Tahap 1 – Pilih blok tanam
+
+1. Pilih blok prioritas dari peta blok tanam yang sudah ada.
+
+2. Cetak peta blok untuk dibawa ke lapangan sebagai rencana kerja
+
+::: {.fig-omitted}
+Gambar 2 (peta rencana kerja blok tanam Batu Empang) tidak ditampilkan pada versi daring.
+:::
+
+### Tahap 2 – Identifikasi anggota LPHD untuk penanaman dan perawatan
+
+3. Tunjukkan peta blok kepada semua anggota LPHD.
+
+4. Untuk setiap blok, catat siapa yang bersedia menanam dan merawatnya.
+
+### Tahap 3 – Padiatapa dengan anggota LPHD
+
+5. Tunjukkan peta blok kepada anggota, agar mereka tahu area mana yang akan dikerjakan.
+
+6. Telusuri blok bersama mereka dan rekam batasnya dengan GPS.
+
+7. Jelaskan mengenai kegiatan restorasi, kesediaan mengikuti SOP penanaman, hak dan kewajiban yang akan mereka terima.
+
+8. Tanyakan kepada setiap anggota apakah mereka bersedia ikut secara sukarela.
+
+9. Tulis anggota yang bersedia di Form 05. Anggota menandatanganinya, dan kepala desa atau yang mewakili menandatangani persetujuannya.
+
+### Tahap 4 – Tinjau lokasi dengan drone (opsional)
+
+10. Di blok, cari tempat terbuka yang cukup luas untuk *take-off* dan *landing* drone.
+
+11. Catat tinggi pohon atau benda tertinggi di sekitar. Tanyakan kepada warga bila ragu.
+
+12. Rencanakan jalur terbang yang mencakup 1 ha di blok yang sangat terbuka, atau 20 × 20 m di blok yang banyak vegetasinya.
+
+13. Pengaturan terbang: *overlap* depan minimal 80%, overlap samping 40%, ketinggian 50–150 m dan selalu di atas benda tertinggi, dengan jalur terbang yang bebas halangan.
+
+![Gambar 3 – Rencana jalur terbang drone untuk peninjauan lokasi: jalur sejajar dengan overlap 80% dan sidelap 40%](../../images/image3.jpeg){.sop-fig fig-alt="Gambar 3 – Rencana jalur terbang drone untuk peninjauan lokasi: jalur sejajar dengan overlap 80% dan sidelap 40%"}
+
+14. Setelah terbang, pastikan foto mencakup seluruh blok.
+
+15. Gabungkan foto menjadi satu gambar (ortomosaik). Simpan dengan nama kode lokasi + blok + tanggal, misalnya BE212_20-08-2026. Kode lokasi: BE Batu Empang, NM Napal Melintang, MP Muara Pemuat, DND Datuk nan Duo (Tabel T3).
+
+### Tahap 5 – *Fixed photo point*
+
+Setelah kelas tutupan vegetasi di setiap blok tanam teridentifikasi, tentukan lokasi *fixed photo point* (FPP) dengan ketentuan:
+
+16. Identifikasi berapa kelas tutupan lahan yang ada dalam blok tersebut, misal tutupan rapat dan tutupan jarang, maka buat 2 *fixed photo point*, jika hanya ada satu maka buat satu saja.
+
+17. Tentukan lokasi FPP di setiap kelas tutupan lahan tersebut.
+
+18. Ambil foto ke empat arah mata angin (utara, timur, selatan, barat) dan satu foto ke atas.
+
+19. Simpan foto dengan nama berkas sesuai Tabel T3 di folder *fixed photo point*
+
+![Gambar 4 – Sketsa pembuatan fixed photo point (FPP): empat arah mata angin dan satu foto ke atas dari patok yang sama, tinggi kamera sekitar 1,5 m, dengan informasi yang dicatat.](../../images/image4.png){.sop-fig fig-alt="Gambar 4 – Sketsa pembuatan fixed photo point (FPP): empat arah mata angin dan satu foto ke atas dari patok yang sama, tinggi kamera sekitar 1,5 m, dengan informasi yang dicatat."}
+
+### Tahap 6 – Tentukan lokasi tanam
+
+20. Setelah pengecekan lokasi, periksa kembali apakah lokasi cocok untuk ditanam dengan mengikuti alur pada gambar berikut.
+
+![Gambar 5 – Alur penentuan lokasi tanam](../../images/image5.jpg){.sop-fig fig-alt="Gambar 5 – Alur penentuan lokasi tanam"}
+
+21. Jika terdapat lokasi yang tidak bisa ditanam seperti karst, tanah berbatu dan bekas PETI, laporkan ke tim Fauna & Flora (FF) sebagai area yang tidak bisa ditanam dan lakukan analisis blok lain sebagai lokasi yang bisa ditanam.
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Setiap blok yang disetujui memiliki Form 05 bertanda tangan
+:::
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Memilih blok tanpa kehadiran anggota LPHD.
+- Memakai peta drone sebagai pengganti batas hasil penelusuran.
+:::
+
+::: {.sop-box .stop}
+[Hentikan dan tahan bila]{.k}
+
+- Anggota LPHD atau pengguna lahan lain tidak setuju, batas disengketakan, atau belum ada izin.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

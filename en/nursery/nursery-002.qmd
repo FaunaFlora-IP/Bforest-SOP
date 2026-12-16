@@ -1,0 +1,84 @@
+---
+title: "NURSERY-002 Procuring and receiving seedlings"
+lang: en
+---
+
+::: doc-line
+**Document No.:** NURSERY-002 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor with the finance officer
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every delivery, from every source
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Purchase Form; Form 01
+:::
+::::::
+
+**Objective.** Accept only healthy, correctly identified grade A or B seedlings, and pay fairly for purchased seedlings.
+
+**Scope.** Four seedling sources: (1) procurement from the community, (2) wildings, (3) raised from seed, (4) implementing partners (e.g. BPDAS, KPHP).
+
+## Steps
+
+### Stage 1 – Record the submission
+
+1.  Purchased seedlings: fill in the *Purchase Order* first (PO number, date, nursery, supplier, species, quantity, price, total) and ask the supplier to sign the statement. Never leave the PO number blank.
+2.  On the day of receipt, fill in the Purchase Form and Form 01.
+
+### Stage 2 – Grade the seedlings
+
+| **Grade** | **Description** | **Decision** |
+|------------------------|------------------------|------------------------|
+| A | Height right for the group (pioneer 20–50 cm, MPTS at least 30 cm, forest timber and RTE at least 25 cm); healthy roots and shoots; straight, strong stem; healthy leaves; no pests or disease. | Accept |
+| B | Slight departure from the standard or minor defects. | Accept |
+| C | Badly damaged or poor roots. | Reject |
+
+### Stage 3 – Record and hand over
+
+3.  Complete the top of Form 01: nursery location, date received, seedling origin, deliverer and receiver.
+4.  Write each species as one row on Form 01: number submitted, accepted (grade A + B) and rejected (grade C).
+5.  The supplier and nursery supervisor sign the handover (BAST). Give the supplier a copy.
+
+### Stage 4 – Pay
+
+6.  Pay only for accepted seedlings (grades A and B).
+7.  Keep the receipt and either the signed proof of cash payment or the bank transfer slip, as applicable. The finance officer records the payment with the same PO number as on Form 01.
+8.  For seedlings from partners (e.g. BPDAS and KPHP), keep the delivery note or handover report. No payment is made for seedlings from government partners.
+
+### Stage 5 – Group the seedlings
+
+9.  Group seedlings in beds by species and date of entry.
+10. Write the species and date of entry on the marker board at each bed.
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Every purchased lot has a PO number on Form 01 and on the payment.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Leaving the PO number blank.
+- Accepting grade C to meet a target.
+- Paying for the number submitted instead of the number accepted.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description              |
+|---------|------------------|--------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP. |

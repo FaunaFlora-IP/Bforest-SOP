@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+// same look as the B-FOREST dashboard: Flatly with a forest-green primary
+$primary: #2c6e49;
+$link-color: #2c6e49;
+$navbar-bg: #2c6e49;
+$navbar-fg: #ffffff;
+
+/*-- scss:rules --*/
+.lang-switch { float: right; font-size: .85rem; border: 1px solid $primary; border-radius: 6px; padding: .15rem .6rem; text-decoration: none; }
+.doc-line { clear: both; color: #6c757d; font-size: .85rem; border-bottom: 1px solid #dee2e6; margin-bottom: 1rem; }
+
+.sop-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .75rem; margin-bottom: 1.25rem; }
+.sop-card { border: 1px solid #dee2e6; border-top: 4px solid $primary; border-radius: 6px; padding: .6rem .8rem; background: #fff; }
+.sop-card p { margin: 0; }
+.sop-card .k { color: #6c757d; font-size: .8rem; }
+.sop-card.c-when { border-top-color: #18bc9c; }
+.sop-card.c-forms { border-top-color: #3498db; }
+
+.sop-box { border: 1px solid; border-radius: 6px; padding: .7rem 1rem .2rem; margin: 1.25rem 0; }
+.sop-box .k { font-weight: 700; }
+.sop-box.check { background: #eaf6ef; border-color: #9fcfb2; }
+.sop-box.mistakes { background: #fdecea; border-color: #f1b0a8; }
+.sop-box.stop { background: #fef5e6; border-color: #f5c577; }
+.sop-box.note { background: #eef5fb; border-color: #aacdea; }
+
+.sop-fig { max-width: min(100%, 620px); height: auto; }
+.fig-omitted { border: 1px dashed #adb5bd; border-radius: 6px; padding: .6rem 1rem; color: #6c757d; font-size: .9rem; margin: 1rem 0; }
+.fig-omitted p { margin: 0; }
+
+.home-head { text-align: center; clear: both; }
+.home-logo { max-width: min(100%, 420px); }
+.home-sub { font-size: 1.35rem; color: $primary; font-weight: 700; }
+.tab-hint { text-align: center; margin-top: 1.5rem; color: $primary; }
+
+.download-note { background: #eaf6ef; border: 1px solid #9fcfb2; border-radius: 6px; padding: .6rem 1rem; margin: 1rem 0; }
+.download-note p { margin: 0; }

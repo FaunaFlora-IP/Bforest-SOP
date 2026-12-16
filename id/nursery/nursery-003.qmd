@@ -1,0 +1,92 @@
+---
+title: "NURSERY-003 Penaburan benih di bedeng tabur"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** NURSERY-003 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Untuk setiap lot benih
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 01
+:::
+::::
+
+**Tujuan.** Mendapatkan daya kecambah tinggi dan seragam dengan sedikit kematian awal.
+
+**Ruang lingkup.** Bedeng dan media tabur, perlakuan benih, perawatan, dan penyapihan ke polibag.
+
+## Sebelum mulai
+
+- Gunakan hanya benih dari pohon induk yang sehat dan matang. Benih tidak boleh busuk, retak, rusak atau berpenyakit.
+
+## Langkah
+
+### Tahap 1 – Siapkan bedeng tabur
+
+1. Hamparkan kerikil atau pasir kasar setebal 5 cm untuk drainase.
+
+2. Isi campuran pasir halus dan tanah 1:1 setebal 10–15 cm. Ratakan dengan papan.
+
+### Tahap 2 – Sterilkan media
+
+3. Siram air mendidih merata di atas bedeng.
+
+### Tahap 3 – Beri perlakuan benih
+
+4. Benih berkulit keras (misalnya Sengon, Albizia, Parkia): masukkan ke air panas sekitar 80 °C selama 5–10 menit, lalu ke air dingin selama 12–24 jam.
+
+5. Benih berkulit lunak (dipterokarpa, Nephelium): rendam dalam air bersih sekitar 12 jam, dan jangan sampai kering.
+
+### Tahap 4 – Tabur
+
+6. Benih halus (Ficus, Jabon, Pulai): campur 1:10 dengan pasir halus kering, tabur merata, dan tutup pasir halus 1–2 mm.
+
+7. Benih sedang dan besar (Sengon, Balam, *Syzygium*): buat alur sedalam 0,5–1 cm berjarak 5 cm. Letakkan benih satu per satu, ujung akar ke bawah, dan tutup setebal ukuran benih.
+
+### Tahap 5 – Sungkup dan siram
+
+8. Siram dengan semprotan halus agar benih tidak hanyut.
+
+9. Tutup bedeng dengan plastik bening (sungkup).
+
+### Tahap 6 – Rawat dan pantau
+
+10. Semprot sekali atau dua kali sehari. Jaga media tetap lembap, tidak tergenang.
+
+11. Buka sungkup setiap pagi antara 07.00 dan 09.00 untuk sirkulasi udara, lalu tutup kembali.
+
+12. Bila muncul layu atau busuk batang, buang semai yang terserang beserta medianya dan pisahkan bedeng itu.
+
+### Tahap 7 – Sapih dan pindahkan ke bedeng
+
+13. Pindahkan semai ke polibag berisi media tanam bila memiliki minimal 2 daun sejati, batang tegak dan kuat, tinggi sekitar 3–5 cm, dan akar cukup kuat untuk dipindah.
+
+14. Saat polibag ditempatkan di bedeng persemaian, catat di Form 01 / F01_Bibit_Masuk.
+
+::: {.sop-box .mistakes}
+[Kesalahan umum]{.k}
+
+- Membiarkan benih lunak mengering.
+- Menabur terlalu dalam.
+- Menutup sungkup sepanjang hari.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

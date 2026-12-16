@@ -1,0 +1,30 @@
+---
+title: "Lampiran F – Formulir"
+lang: id
+toc: false
+---
+
+Daftar ini menunjukkan formulir mana yang diperlukan untuk setiap SOP. Formulir diisi dalam Bahasa Indonesia.
+
+::: {.download-note}
+**Semua formulir:** [Versi cetak (kertas)]({{< var all-print >}}) · [Lembar Excel]({{< var all-excel >}})
+:::
+
+| Formulir | Nama | Dipakai pada SOP | Cetak (kertas) | Excel |
+|---|---|---|---|---|
+| PO | Pesanan pembelian | [NURSERY-002](../nursery/nursery-002.qmd) | [Cetak]({{< var po-print >}}) | [Excel]({{< var po-excel >}}) |
+| Form 01 | Bibit masuk | [NURSERY-002](../nursery/nursery-002.qmd), [NURSERY-003](../nursery/nursery-003.qmd), [NURSERY-004](../nursery/nursery-004.qmd), [NURSERY-006](../nursery/nursery-006.qmd) | [Cetak]({{< var form01-print >}}) | [Excel]({{< var form01-excel >}}) |
+| Form 02a | Bibit mati bulanan | [NURSERY-006](../nursery/nursery-006.qmd) | [Cetak]({{< var form02a-print >}}) | [Excel]({{< var form02a-excel >}}) |
+| Form 02b | Bibit keluar | [NURSERY-006](../nursery/nursery-006.qmd), [NURSERY-007](../nursery/nursery-007.qmd), [RESTORE-002](../restoration/restore-002.qmd) | [Cetak]({{< var form02b-print >}}) | [Excel]({{< var form02b-excel >}}) |
+| Form 03 | Penanaman | [RESTORE-002](../restoration/restore-002.qmd), [RESTORE-003](../restoration/restore-003.qmd) | [Cetak]({{< var form03-print >}}) | [Excel]({{< var form03-excel >}}) |
+| Form 04 | Monitoring penanaman | [RESTORE-003](../restoration/restore-003.qmd) | [Cetak]({{< var form04-print >}}) | [Excel]({{< var form04-excel >}}) |
+| Form 05 | Kesediaan keterlibatan dalam restorasi | [RESTORE-001](../restoration/restore-001.qmd) | [Cetak]({{< var form05-print >}}) | – |
+| Form 06 | Insiden | [ESS-001](../safety/ess-001.qmd) | [Cetak]({{< var form06-print >}}) | – |
+| Form 07 | Pemakaian pupuk | [ESS-002](../safety/ess-002.qmd), [RESTORE-002](../restoration/restore-002.qmd) | [Cetak]({{< var form07-print >}}) | – |
+| Form 08 | Plot contoh permanen (PSP): lembar 1 dan 2 | [BIO-PSP-001](../biodiversity/bio-psp-001.qmd) | [Cetak]({{< var form08-print >}}) | [Excel]({{< var form08-excel >}}) |
+| Form 09 | Pemasangan kamera intai | [BIO-CT-001](../biodiversity/bio-ct-001.qmd) | [Cetak]({{< var form09-print >}}) | [Excel]({{< var form09-excel >}}) |
+| Form 10 | Pemasangan perekam suara | [BIO-PAM-001](../biodiversity/bio-pam-001.qmd) | [Cetak]({{< var form10-print >}}) | [Excel]({{< var form10-excel >}}) |
+| SMART | Persiapan patroli/survei lapangan | [BIO-SMART-001](../biodiversity/bio-smart-001.qmd) | [Cetak]({{< var smart-prep-print >}}) | – |
+| SMART | Pergerakan patroli | [BIO-SMART-001](../biodiversity/bio-smart-001.qmd) | [Cetak]({{< var smart-move-print >}}) | – |
+
+: {tbl-colwidths="[11,28,31,18,12]"}

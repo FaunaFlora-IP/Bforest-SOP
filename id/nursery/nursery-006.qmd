@@ -1,0 +1,66 @@
+---
+title: "NURSERY-006 Pemantauan bibit, stok dan pencatatan"
+lang: id
+---
+
+::: {.doc-line}
+**No. Dokumen:** NURSERY-006 · **Tanggal efektif:** 18 November 2026 · **Versi:** 2.0
+:::
+
+:::: {.sop-cards}
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Penanggung jawab]{.k}
+
+Pengawas persemaian; petugas persemaian
+:::
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> Kapan]{.k}
+
+Akhir setiap bulan, setelah semua bibit di bedeng dihitung
+:::
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Formulir]{.k}
+
+Form 02a (bibit mati bulanan)
+:::
+::::
+
+**Tujuan.** Mengetahui jumlah bibit setiap jenis di persemaian, dan hanya mengirim bibit yang siap.
+
+**Ruang lingkup.** Mencatat bibit mati, hitungan bulanan, dan memutuskan bibit mana yang siap.
+
+## Sebelum mulai
+
+- Rekap stok per jenis bulan lalu sudah tersedia (dihitung dari Form 01 masuk, Form 02b keluar dan Form 02a mati/afkir).
+
+## Langkah
+
+### Akhir bulan: periksa dan hitung setiap bedeng
+
+1. Periksa setiap bibit: daun (kuning, mati atau gugur), batang (luka, busuk), akar (busuk, basah, melilit) dan hama atau penyakit. Tulis masalah dan tindakan yang dilakukan di halaman akhir bulan logbook.
+
+2. Hitung semua bibit hidup dan mati setiap jenis. Hitung seluruh bedeng; jangan menaksir.
+
+3. Isi Form 02a sekali untuk bulan itu: satu baris per jenis dengan jumlah Mati / Afkir dan Selisih hitung (+ bila hasil hitung lebih dari rekap stok, − bila kurang). Tulis penyebab mati atau alasan selisih di Keterangan.
+
+4. Buang bibit yang mati.
+
+### Tentukan kesiapan bibit (logbook)
+
+5. SIAP: daun hijau, batang berkayu, tajuk seimbang, akar sehat, tanpa hama.
+
+6. TUNGGU: tumbuh lambat, batang atau akar lemah, atau ada hama. Rawat dan periksa lagi bulan depan.
+
+7. TOLAK: tidak dapat pulih. Tulis di kolom Mati / Afkir di Form 02a.
+
+::: {.sop-box .check}
+[Pemeriksaan]{.k}
+
+- Setiap jenis dihitung setiap bulan, dan Form 02a diisi sekali per bulan untuk setiap persemaian.
+:::
+
+## Riwayat dan deskripsi revisi dan versi
+
+| Versi | Tanggal | Deskripsi |
+|---|---|---|
+| 2.0 | 18 November 2026 | Versi 2.0 SOP ini. |

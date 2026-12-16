@@ -1,0 +1,78 @@
+---
+title: "ESS-001 Occupational safety and PPE"
+lang: en
+---
+
+::: doc-line
+**Document No.:** ESS-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Safety officer; nursery and field supervisors
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Before and during all nursery and field work
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 06 (incidents)
+:::
+::::::
+
+**Objective.** Keep every worker, contractor and guest safe, and make sure everyone knows what to do in an emergency.
+
+**Scope.** Nursery work, seedling transport, planting, maintenance, monitoring and patrols.
+
+## Before you start
+
+- A first aid kit and a working phone or radio are at the work site.
+
+## Steps
+
+### Stage 1 – Check before working
+
+1.  Check all tools and equipment to make sure they work well and are not dangerous.
+2.  Check cutting tools, shade net, posts, the watering system, nursery beds and seedbeds for damage or defects.
+3.  Make sure all required PPE is available and in good condition.
+4.  Check the work area for hazards such as slippery ground, unstable trees, falling branches or dangerous animals.
+5.  Make sure first aid supplies, drinking water and communication devices are available when needed.
+6.  Report damaged equipment and PPE, and replace or repair it before use.
+7.  Do not use damaged or unsafe equipment until it has been repaired or replaced.
+8.  Do not cross a river for any activity when the water is high.
+
+### Stage 2 – Wear the right PPE
+
+9.  All workers must wear PPE suited to the activity and the identified hazards.
+
+| **Activity** | **Required PPE** |
+|------------------------------------|------------------------------------|
+| General nursery work | Closed, non-slip footwear and work gloves suited to the task |
+| Vegetation clearing and planting | Boots, work gloves, long sleeves, long trousers, and eye protection when using cutting tools |
+| Digging and soil preparation | Boots and work gloves |
+| Loading and transporting seedlings | Safety footwear, work gloves, and a reflective vest when working around vehicles |
+| Applying compost or animal manure (at planting only) | Work gloves, long sleeves and closed footwear; wash hands after handling compost or manure |
+
+### Stage 3 – Emergency response
+
+In case of injury, illness or an unsafe event:
+
+10. Stop work and secure the area.
+11. Move the injured person away from danger only if it is safe.
+12. Give first aid according to the level of training of the first aider.
+13. Call emergency medical services or arrange evacuation if needed.
+14. Inform the Nursery Supervisor immediately.
+15. Record the event on Form 06 the same day: what happened, where, the cause, the first aid given, and what is being done to prevent it happening again.
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

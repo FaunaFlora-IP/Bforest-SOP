@@ -1,0 +1,30 @@
+---
+title: "Appendix F – Forms"
+lang: en
+toc: false
+---
+
+This list shows which forms each SOP needs. The forms themselves are in Indonesian, as field teams fill them in.
+
+::: {.download-note}
+**All forms:** [Print version (paper)]({{< var all-print >}}) · [Excel sheet]({{< var all-excel >}})
+:::
+
+| Form | Name | Used in SOP | Print (paper) | Excel |
+|---|---|---|---|---|
+| PO | Purchase order | [NURSERY-002](../nursery/nursery-002.qmd) | [Print]({{< var po-print >}}) | [Excel]({{< var po-excel >}}) |
+| Form 01 | Seedlings received | [NURSERY-002](../nursery/nursery-002.qmd), [NURSERY-003](../nursery/nursery-003.qmd), [NURSERY-004](../nursery/nursery-004.qmd), [NURSERY-006](../nursery/nursery-006.qmd) | [Print]({{< var form01-print >}}) | [Excel]({{< var form01-excel >}}) |
+| Form 02a | Monthly dead seedlings | [NURSERY-006](../nursery/nursery-006.qmd) | [Print]({{< var form02a-print >}}) | [Excel]({{< var form02a-excel >}}) |
+| Form 02b | Seedlings dispatched | [NURSERY-006](../nursery/nursery-006.qmd), [NURSERY-007](../nursery/nursery-007.qmd), [RESTORE-002](../restoration/restore-002.qmd) | [Print]({{< var form02b-print >}}) | [Excel]({{< var form02b-excel >}}) |
+| Form 03 | Planting | [RESTORE-002](../restoration/restore-002.qmd), [RESTORE-003](../restoration/restore-003.qmd) | [Print]({{< var form03-print >}}) | [Excel]({{< var form03-excel >}}) |
+| Form 04 | Planting monitoring | [RESTORE-003](../restoration/restore-003.qmd) | [Print]({{< var form04-print >}}) | [Excel]({{< var form04-excel >}}) |
+| Form 05 | Consent to take part in restoration | [RESTORE-001](../restoration/restore-001.qmd) | [Print]({{< var form05-print >}}) | – |
+| Form 06 | Incident | [ESS-001](../safety/ess-001.qmd) | [Print]({{< var form06-print >}}) | – |
+| Form 07 | Fertiliser use | [ESS-002](../safety/ess-002.qmd), [RESTORE-002](../restoration/restore-002.qmd) | [Print]({{< var form07-print >}}) | – |
+| Form 08 | Permanent sample plot (PSP): sheets 1 and 2 | [BIO-PSP-001](../biodiversity/bio-psp-001.qmd) | [Print]({{< var form08-print >}}) | [Excel]({{< var form08-excel >}}) |
+| Form 09 | Camera trap installation | [BIO-CT-001](../biodiversity/bio-ct-001.qmd) | [Print]({{< var form09-print >}}) | [Excel]({{< var form09-excel >}}) |
+| Form 10 | Sound recorder installation | [BIO-PAM-001](../biodiversity/bio-pam-001.qmd) | [Print]({{< var form10-print >}}) | [Excel]({{< var form10-excel >}}) |
+| SMART | Patrol/field survey preparation | [BIO-SMART-001](../biodiversity/bio-smart-001.qmd) | [Print]({{< var smart-prep-print >}}) | – |
+| SMART | Patrol movement | [BIO-SMART-001](../biodiversity/bio-smart-001.qmd) | [Print]({{< var smart-move-print >}}) | – |
+
+: {tbl-colwidths="[11,28,31,18,12]"}

@@ -1,0 +1,108 @@
+---
+title: "BIO-SMART-001 SMART patrol"
+lang: en
+---
+
+::: doc-line
+**Document No.:** BIO-SMART-001 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+KPHP Limau officers and field officers
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every SMART patrol in the B-Forest area.
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Patrol Preparation Form and Patrol Movement Form
+:::
+::::::
+
+**Objective.** Carry out safe and planned patrols.
+
+**Scope.** Planning, team and risk, field work, threats, safety, communication, data and evaluation.
+
+## Before you start
+
+- Every patrol is led by a KPHP Limau officer who holds a law enforcement mandate.
+- Every member carries an assignment letter (SPT) from the head of KPHP and/or the village head or LPHD/A.
+
+## Steps
+
+### Stage 1 – Plan
+
+1.  Hold a planning meeting with KPHP, team members, village officials, LPHD/A and representatives of youth and women.
+2.  Choose locations based on threat reports from the community, previous SMART results and areas not patrolled for a long time.
+3.  Plan the route: entry and exit access, terrain, large rivers, weather, camp sites, when and where to report, and alternative routes.
+
+### Stage 2 – Prepare the team and equipment
+
+4.  Form a team of 4–8 people with community members who are healthy, know the area and can use GPS, binoculars, camera and data sheets.
+5.  Assess risks from terrain, weather, community acceptance and dangerous animals, then arrange transport and drop-off and pick-up points.
+6.  Check equipment the day before: personal gear, GPS, compass and 1:50,000 map, phone, radio or satellite phone, camera, batteries, data sheets, SPT, camping gear, first aid kit, rope.
+7.  The team leader signs the Patrol Preparation Form and gives it to the coordinator before leaving.
+
+### Stage 3 – Patrol and record
+
+8.  Keep the GPS track and the *SMART Mobile* device on during the patrol; turn them off during rest and camping. Record active searching separately from travel.
+9.  Record every observation on the team representative's *SMART Mobile* device.
+10. As a backup, also record every observation on the data sheet and as a GPS point with a photo: animals and their signs, threats, start, camp and end points, signal points.
+
+### Stage 4 – Deal with threats
+
+11. Snares: any member may dismantle and carry them; bring them back as evidence where possible.
+12. Suspected offenders: only KPHP officers decide and act. Other members do not approach, question, detain or disarm anyone; they record from a safe distance.
+
+### Stage 5 – Stay safe
+
+13. Make camp from 16:00 (earlier in bad weather), near water, away from animal trails, above the flood line, away from dead trees.
+14. If there is a problem use STOP: sit, think, observe, plan.
+15. Rivers and cliffs: cross at the safest point, best swimmer or climber first, rope of at least 9.8 mm with an anchor and a backup.
+16. Extreme weather: stop, take shelter, report. Dangerous animals: no walking at night, stay calm, back away slowly, warn the others. Illness or injury: rest and report.
+
+### Stage 6 – Communicate
+
+17. Inform the village head or land manager before entering their area. Report illegal activity and route changes to the head of KPHP, the coordinator and village officials.
+18. In an emergency the leader reports immediately; KPHP, the coordinator and village officials arrange help (BBTNKS, police, BNPB, BASARNAS, local government).
+
+### Stage 7 – After the patrol
+
+19. Make sure data sheets, photos and GPX files are complete. Download the GPX and clear the GPS.
+20. Hold a short debrief with the team, then enter the data into SMART. Correct errors with a reason and keep the original data.
+21. Send the SMART export to the KPHP Limau Unit VII admin and the B-Forest database; submit the patrol report to the head of UPTD KPHP Limau Unit VII.
+22. Hold an evaluation meeting (KPHP, coordinator, village officials) and plan the next patrol.
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Every patrol has a signed Patrol Preparation Form, GPS, data sheets and a *SMART Mobile* device.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Leaving the GPS track on at camp.
+- Non-KPHP members confronting offenders.
+- Not reporting a route change.
+:::
+
+::: {.sop-box .stop}
+[Stop and hold if]{.k}
+
+- A member is unwell, or the weather or terrain is unsafe.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

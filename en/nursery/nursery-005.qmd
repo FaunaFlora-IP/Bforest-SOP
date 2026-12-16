@@ -1,0 +1,66 @@
+---
+title: "NURSERY-005 Seedling maintenance and hardening"
+lang: en
+---
+
+::: doc-line
+**Document No.:** NURSERY-005 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Nursery supervisor and field workers
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Every day, from potting until delivery
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+None. Follow the care poster at the nursery.
+:::
+::::::
+
+**Objective.** Keep seedlings healthy, and make them strong enough for the field.
+
+**Scope.** Watering, weeding, moving polybags, hardening.
+
+## Steps
+
+### Every day: water
+
+1.  Water twice a day, 07:00–09:30 and 15:00–16:30, with a fine spray, until water drips from the polybag.
+2.  On rainy days, water only if the medium feels dry.
+
+### Every day: monitor the seedlings
+
+3.  Check for damaged leaves, wilting, spots and stem rot.
+4.  Move sick seedlings to the quarantine bed immediately.
+5.  Pick off pests and remove diseased leaves by hand.
+6.  Pull any weeds in the polybags by hand without disturbing the roots.
+7.  Move polybags with dead seedlings to a separate bed area, so that they are counted at the end-of-month count (NURSERY-006).
+
+### One month before planting: hardening
+
+8.  Move seedlings gradually from shade to a more open place.
+9.  Reduce watering gradually, for example from twice to once a day. Watch for severely wilting seedlings.
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Watering during heavy rain.
+- Skipping hardening.
+- Leaving sick seedlings next to healthy ones.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description             |
+|---------|------------------|-------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP |

@@ -1,0 +1,109 @@
+---
+title: "RESTORE-003 Maintenance, monitoring and replacement planting"
+lang: en
+---
+
+::: doc-line
+**Document No.:** RESTORE-003 · **Effective date:** 18 November 2026 · **Version:** 2.0
+:::
+
+:::::: sop-cards
+::: {.sop-card .c-who}
+[<i class="bi bi-person-fill"></i> Person in charge]{.k}
+
+Restoration partner (LPHD member working the block); FF field team for supervision
+:::
+
+::: {.sop-card .c-when}
+[<i class="bi bi-clock"></i> When]{.k}
+
+Restoration partner: every month. FF: every block at least every 3 months.
+:::
+
+::: {.sop-card .c-forms}
+[<i class="bi bi-file-earmark-text"></i> Forms]{.k}
+
+Form 04 (monthly count by restoration partner, sent by WhatsApp, and FF validation); Form 03 (replacements)
+:::
+::::::
+
+**Objective.** Keep plants alive and growing through the first two years, measure survival and health against targets, and replace losses.
+
+**Scope.** Maintenance (weeding, mulching, watering, protection), monitoring and replacement planting.
+
+## Before you start
+
+- The block has been handed over after planting with its Form 03 planting list.
+- Every block has an appointed restoration partner who has the WhatsApp contact of the FF field team.
+
+## Steps
+
+### Stage 1 – Plan visits and counts
+
+| **Months after planting** | **Maintenance visits** | **Restoration partner count (Form 04, WhatsApp)** | **FF visit and validation (Form 04)** |
+|------------------|------------------|------------------|------------------|
+| 1–6 | Every month | Every month | At least every 3 months (M3, M6) |
+| 7–24 | Every 2–3 months, according to weed growth | Every 3 months | At least every 3 months |
+| More than 24 | According to monitoring results and field conditions | Every 3 months | At least every 3 months |
+
+1.  Add visits after pest attacks, heavy weed growth, drought, flood or other damage.
+
+### Stage 2 – Weed (every visit)
+
+2.  Weed a circle of 1 m radius around every plant at every visit, by hand or cut close to the ground, without leaving bare soil. Remove grass, ferns and climbers, especially *alang-alang* (cogon grass).
+3.  Where grass is dense (e.g. *alang-alang* taller than the seedlings), also slash a strip about 1 m wide along the planting row between the circles; leave the cut grass on the ground as mulch.
+
+### Stage 3 – Record the visit
+
+4.  Record every visit in the field logbook (maintenance page): date, block ID, team, activity, number of plants treated, problems, actions and follow-up.
+
+### Stage 4 – Monthly count by the restoration partner
+
+5.  Every month, walk the whole block and count live and dead stems of each species on Form 04 (count type: monthly restoration partner count).
+6.  Send the figures by WhatsApp to the FF field team: block ID, date, and for each species the number of live and dead stems (a photo of the Form 04 page is enough). Dead and missing stems are the replacement requirement.
+7.  The FF field team saves each month's WhatsApp reports with the block records (export or screenshot).
+
+### Stage 5 – FF supervision and validation (at least every 3 months)
+
+8.  Visit every block at least every 3 months. Check maintenance and count all stems per species with the restoration partner on Form 04 (count type: FF validation). Write the partner's last WhatsApp count in the Remarks column for each species.
+9.  Compare the count with the partner's last WhatsApp report. If they differ, check together and agree the correct figure.
+
+### Stage 6 – Set photo points
+
+10. Use the fixed photo points (FPP) made during the site survey (RESTORE-001: one per land cover class in each block). Add one if a block has none, in a place that is easy to reach, representative and unlikely to be disturbed.
+11. Mark it with a PVC post, concrete stake or iron stake labelled with the FPP ID (Table T3), block ID and date. Record GPS and compass bearing in the field logbook (photo list).
+
+### Stage 7 – Take photos
+
+12. Stand at the stake. Hold the camera 1.5 m high with the same direction, focal length and zoom every time.
+13. Photograph north (0°), east (90°), south (180°) and west (270°) with the camera level, and straight up (90°, canopy), as in the site survey (RESTORE-001).
+14. Record date, time, weather, photographer and FPP ID. Name files \<FPP ID\>\_\<direction\>\_\<dd-mm-yyyy\> with direction N, E, S, W or UP (Table T3).
+15. Repeat right after planting, every 3 months in year 1, every 6 months afterwards, and after fire, flood or storm.
+
+### Stage 8 – Replace
+
+16. Replace dead, missing or permanently damaged plants at the start of the rainy season or at the next visit, with the same species where possible, keeping the proportions of MPTS, forest timber and RTE.
+17. Record replacements on Form 03 with *Tanam* = SULAMAN and the number per species.
+
+::: {.sop-box .check}
+[Checks]{.k}
+
+- Every block sends its count by WhatsApp every month (Form 04).
+- FF validates every block at least every 3 months (Form 04).
+- Survival of 90% or more at month 3 and 80% or more at month 12.
+- Every plant has a clean 1 m circle after every visit; no herbicide and no burning.
+:::
+
+::: {.sop-box .mistakes}
+[Common mistakes]{.k}
+
+- Counting replacements as original plants.
+- Over-weeding until the soil is bare.
+- Slashing seedlings hidden in tall grass.
+:::
+
+## Revision and version history and description
+
+| Version | Date             | Description              |
+|---------|------------------|--------------------------|
+| 2.0     | 18 November 2026 | Version 2.0 of this SOP  |

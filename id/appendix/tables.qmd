@@ -1,0 +1,277 @@
+---
+title: "Lampiran T – Tabel"
+lang: id
+---
+
+## Tabel T1 – Daftar prioritas jenis tanam 
+
+::: {.download-note}
+**Versi 2.0** · berlaku 18 November 2026. Unduh tabel: [Versi cetak (kertas)]({{< var t1-print >}}) · [Lembar Excel]({{< var t1-excel >}})
+:::
+
+| **Nama lokal** | **Nama ilmiah** | **Kategori\*** | **Famili** | **IUCN** |
+|----|----|----|----|----|
+| Mersawa | *Anisoptera costata* | RTE | Dipterocarpaceae | EN |
+| Gaharu | *Aquilaria malaccensis* | RTE | Thymelaeaceae | CR |
+| Manti bukit | *Hopea sangal* | RTE | Dipterocarpaceae | VU |
+| Murau | *Shorea gibbosa* | RTE | Dipterocarpaceae | VU |
+| Kelukup | *Shorea ovalis* | RTE | Dipterocarpaceae | EN |
+| Sengkawang | *Shorea singkawang* | RTE | Dipterocarpaceae | VU |
+| Meranti | *Shorea spp.* | RTE | Dipterocarpaceae |  |
+| Kayu sago | *Albizia pedicellata* | KYU | Fabaceae |  |
+| Pulai | *Alstonia scholaris* | KYU | Apocynaceae | LC |
+| Jabon | *Anthocephalus cadamba* | KYU | Rubiaceae |  |
+| Cempedak hutan | *Artocarpus integer* | KYU | Moraceae |  |
+| Tampang | *Artocarpus nitidus* | KYU | Moraceae |  |
+| Terap | *Artocarpus odoratissimus* | KYU | Moraceae |  |
+| Dampa-dampa | *Artocarpus rigidus* | KYU | Moraceae |  |
+| Kayu bawang | *Azadirachta excelsa* | KYU | Meliaceae |  |
+| Tampui | *Baccaurea bracteata* | KYU | Phyllanthaceae |  |
+| Tampoi | *Baccaurea lanceolata* | KYU | Phyllanthaceae |  |
+| Rambai | *Baccaurea motleyana* | KYU | Phyllanthaceae |  |
+| Kayu mempaung | *Baccaurea racemosa* | KYU | Phyllanthaceae |  |
+| Kedondong hutan | *Canarium littorale* | KYU | Burseraceae | LC |
+| Brangan | *Castanopsis argentea* | KYU | Fagaceae | EN |
+| Medang kulit manis | *Cinnamomum sintoc* | KYU | Lauraceae |  |
+| Gronggang | *Cratoxylum arborescens* | KYU | Hypericaceae | LC |
+| Mutun | *Cratoxylum cochinchinense* | KYU | Hypericaceae |  |
+| Arang-arang | *Diospyros macrophylla* | KYU | Ebenaceae |  |
+| Keruing gunung | *Dipterocarpus retusus* | RTE | Dipterocarpaceae |  |
+| Kasai gunung | *Dracontomelon dao* | KYU | Anacardiaceae |  |
+| Jelutung | *Dyera costulata* | KYU | Apocynaceae | LC |
+| Tembesu | *Fagraea fragrans* | KYU | Gentianaceae |  |
+| Naran | *Knema latericia* | KYU | Myristicaceae | LC |
+| Menggris | *Koompassia excelsa* | KYU | Fabaceae | LC |
+| Manggris | *Koompassia malaccensis* | KYU | Fabaceae | LC |
+| Mempening | *Lithocarpus conocarpus* | KYU | Fagaceae |  |
+| Medang pauh | *Litsea angulata* | KYU | Lauraceae |  |
+| Medang | *Litsea spp.* | KYU | Lauraceae |  |
+| Rambutan hutan | *Nephelium cuspidatum* | KYU | Sapindaceae |  |
+| Ridan bukit | *Nephelium uncinatum* | KYU | Sapindaceae |  |
+| Balam merah | *Palaquium gutta* | KYU | Sapotaceae |  |
+| Tembalun | *Parashorea lucida* | KYU | Dipterocarpaceae |  |
+| Kasai air | *Pometia pinnata* | KYU | Sapindaceae |  |
+| Medang labu | *Sandoricum koetjape* | KYU | Meliaceae |  |
+| Merpayang | *Scaphium macropodum* | KYU | Malvaceae |  |
+| Tengkawang | *Shorea sumatrana* | RTE | Dipterocarpaceae |  |
+| Buni | *Syzygium hirtum* | KYU | Myrtaceae |  |
+| Ubah | *Syzygium muelleri* | KYU | Myrtaceae |  |
+| Ketapang | *Terminalia catappa* | KYU | Combretaceae | LC |
+| Surian | *Toona sureni* | KYU | Meliaceae |  |
+| Kersik | *Xanthophyllum ellipticum* | KYU | Polygalaceae |  |
+| Ridan sungai | *Xerospermum noronhianum* | KYU | Sapindaceae |  |
+| Kabau | *Archidendron microcarpum* | MPTS | Fabaceae |  |
+| Jengkol | *Archidendron pauciflorum* | MPTS | Fabaceae |  |
+| Aren | *Arenga pinnata* | MPTS | Arecaceae |  |
+| Kulit manis | *Cinnamomum iners* | MPTS | Lauraceae |  |
+| Durian | *Durio zibethinus* | MPTS | Malvaceae |  |
+| Asam kandis | *Garcinia spp.* | MPTS | Clusiaceae |  |
+| Duku | *Lansium domesticum* | MPTS | Meliaceae |  |
+| Mangga | *Mangifera indica* | MPTS | Anacardiaceae |  |
+| Kepayang | *Pangium edule* | MPTS | Achariaceae |  |
+| Petai | *Parkia speciosa* | MPTS | Fabaceae |  |
+| Suren | *Toona chinensis* | MPTS | Meliaceae |  |
+| Petai-petai | *Archidendron clypearia* | PIO | Fabaceae |  |
+| Petai meranti | *Archidendron ellipticum* | PIO | Fabaceae |  |
+| Sengon | *Falcataria moluccana* | PIO | Fabaceae |  |
+| Hamerang putih | *Ficus padana* | PIO | Moraceae |  |
+| Kayu ara | *Ficus spp.* | PIO | Moraceae |  |
+| Emang daun putih | *Macaranga pruinosa* | PIO | Euphorbiaceae |  |
+| Walik angin | *Mallotus paniculatus* | PIO | Euphorbiaceae |  |
+| Medang keladi | *Melicope lunu-ankenda* | PIO | Rutaceae |  |
+| Petai belalang | *Parkia sumatrana* | PIO | Fabaceae |  |
+| Sungkai | *Peronema canescens* | PIO | Lamiaceae |  |
+| Bayur | *Pterospermum javanicum* | PIO | Malvaceae |  |
+| Kelat putih | *Syzygium lineatum* | PIO | Myrtaceae |  |
+| Medang lonce | *Vitex pinnata* | PIO | Lamiaceae |  |
+| Laban | *Vitex pubescens* | PIO | Lamiaceae |  |
+
+\* Kode kategori: PIO = pionir; KYU = kayu hutan; MPTS = jenis serbaguna (multipurpose tree species); RTE = jenis langka, terancam dan genting (rare, threatened and endangered).
+
+## Tabel T3 – Kode lokasi dan format ID
+
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 38%" />
+<col style="width: 37%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Butir</strong></th>
+<th style="text-align: center;"><strong>Format</strong></th>
+<th style="text-align: center;"><strong>Contoh dan keterangan</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kode desa</strong></td>
+<td><p>BE = Batu Empang</p>
+<p>DND = Datuk nan Duo</p>
+<p>MP = Muara Pemuat</p>
+<p>NM = Napal Melintang</p></td>
+<td>Dipakai di semua formulir dan nama folder NAS (BE_, DND_, MP_, NM_).</td>
+</tr>
+<tr>
+<td><strong>ID blok tanam</strong></td>
+<td>Sesuai peta blok tanam</td>
+<td>Ditulis sama persis di Form 02b, 03, 04, 05 dan 07.</td>
+</tr>
+<tr>
+<td><strong>Ortomosaik drone (opsional)</strong></td>
+<td>&lt;kode desa&gt;&lt;blok&gt;_&lt;dd-mm-yyyy&gt;</td>
+<td>BE212_20-08-2026 (RESTORE-001)</td>
+</tr>
+<tr>
+<td><strong>ID titik foto tetap (FPP)</strong></td>
+<td>&lt;ID blok&gt;-FPP&lt;n&gt;</td>
+<td>n = 1, 2, ... satu per kelas tutupan di blok (RESTORE-001, RESTORE-003)</td>
+</tr>
+<tr>
+<td><strong>Foto FPP</strong></td>
+<td>&lt;ID FPP&gt;_&lt;arah&gt;_&lt;dd-mm-yyyy&gt;.jpg</td>
+<td>Arah N, E, S, W, UP. NAS: 03_RESTORATION/04_Fixed_Photo_Point/&lt;desa&gt;/&lt;ID FPP&gt;/</td>
+</tr>
+<tr>
+<td><strong>ID PSP</strong></td>
+<td>PSP-&lt;kode desa&gt;-&lt;n&gt;</td>
+<td>PSP-MP-1 (BIO-PSP-001)</td>
+</tr>
+<tr>
+<td><strong>Nomor pohon PSP</strong></td>
+<td>&lt;ID PSP&gt;-&lt;nn&gt;; cabang ditambah huruf</td>
+<td>PSP-MP-1-01, PSP-MP-1-01a</td>
+</tr>
+<tr>
+<td><strong>Foto PSP</strong></td>
+<td><p>&lt;ID PSP&gt;_&lt;arah&gt;_&lt;dd-mm-yyyy&gt;.jpg</p>
+<p>&lt;nomor pohon&gt;_&lt;dd-mm-yyyy&gt;.jpg</p></td>
+<td>Arah N, E, S, W, UP. NAS: 03_RESTORATION/05_PSP/&lt;desa&gt;/&lt;ID PSP&gt;/</td>
+</tr>
+<tr>
+<td><strong>ID stasiun kamera intai</strong></td>
+<td>&lt;kode desa&gt;&lt;nn&gt;</td>
+<td>MP01 (BIO-CT-001)</td>
+</tr>
+<tr>
+<td><strong>ID stasiun akustik</strong></td>
+<td>AK-&lt;kode desa&gt;&lt;nn&gt;</td>
+<td>AK-MP01 (BIO-PAM-001). Ditulis sama persis di folder NAS dan Form 10.</td>
+</tr>
+</tbody>
+</table>
+
+## Tabel T4 – Profil perekaman kamera intai 
+
+| **Butir** | **Pengaturan** |
+|----|----|
+| **Jam aktif** | 24 jam (siang dan malam) |
+| **Mode perekaman** | Foto atau video. Pakai satu mode yang sama untuk semua kamera dalam satu sesi |
+| **Mode foto** | 3 foto per picu |
+| **Mode video** | 10 detik per picu |
+| **Tanggal dan jam** | Tercetak pada setiap foto atau video; jam kamera diatur ke UTC+7 (WIB) |
+
+## Tabel T5 – Profil perekaman akustik AudioMoth 
+
+| **Butir**         | **Pengaturan**                                  |
+|-------------------|-------------------------------------------------|
+| **Perekam**       | AudioMoth, satu unit per stasiun                |
+| **Laju sampel**   | 48 kHz, 16-bit                                  |
+| **Pola rekam**    | Rekam 10 menit, jeda 30 menit (siklus 40 menit) |
+| **Jendela waktu** | 24 jam                                          |
+| **Jam perekam**   | UTC+7 (WIB)                                     |
+| **Upaya**         | Jam rekaman aktif                               |
+
+## Tabel T6 – Desain subplot PSP (IHN 2.0, hutan lahan kering, rawa dan tanaman)
+
+| **Subplot** | **Radius (jarak datar)** | **Luas** | **Yang dicatat** |
+|----|----|----|----|
+| **A** | 1 m | 3,14 m² | Regenerasi: DBH di bawah 5 cm dan tinggi minimal 10 cm; hanya jenis dan jumlah |
+| **B** | 5 m | 78,5 m² | Pohon DBH 5 sampai di bawah 20 cm |
+| **C** | 15 m | 706,9 m² | Pohon DBH 20 sampai di bawah 40 cm |
+| **D** | 25 m | 1.963,5 m² | Pohon DBH 40 cm atau lebih |
+
+Satu PSP = satu plot lingkaran (setara Plot P). Klaster IHN lengkap terdiri dari Plot P, Plot U (100 m ke utara) dan Plot T (100 m ke timur).
+
+## Tabel T7 – Kode isian PSP (Form 08)
+
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 73%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Peubah</strong></th>
+<th style="text-align: center;"><strong>Kode dan arti</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kategori</strong></td>
+<td>REGENERASI · POHON TANAM · POHON · ROTAN · LIANA · BAMBU · PALEM</td>
+</tr>
+<tr>
+<td><strong>Status pohon</strong></td>
+<td><p>1 Hidup</p>
+<p>2 Mati, cabang dan ranting masih ada tanpa daun</p>
+<p>3 Mati, hanya cabang besar tanpa ranting dan daun</p>
+<p>4 Mati, hampir tanpa cabang, ranting dan daun</p>
+<p>5 Mati berupa tunggul</p></td>
+</tr>
+<tr>
+<td><strong>Penutupan lahan</strong></td>
+<td><p><strong>Hutan:</strong></p>
+<ul>
+<li>Hutan lahan kering primer</li>
+<li>Hutan lahan kering sekunder</li>
+<li>Hutan rawa primer</li>
+<li>Hutan rawa sekunder</li>
+<li>Hutan tanaman</li>
+</ul>
+<p><strong>Non-hutan:</strong></p>
+<ul>
+<li>Semak belukar</li>
+<li>Semak belukar rawa</li>
+<li>Perkebunan</li>
+<li>Lahan terbuka</li>
+<li>Pertanian lahan kering</li>
+<li>Pertanian lahan kering campur</li>
+<li>Rawa</li>
+</ul></td>
+</tr>
+<tr>
+<td><strong>Kerapatan tajuk</strong></td>
+<td>1 Rapat (&gt; 60%) · 2 Sedang (30–60%) · 3 Jarang (10–29%) · 4 Terbuka (&lt; 10%)</td>
+</tr>
+<tr>
+<td><strong>Struktur vertikal tajuk</strong></td>
+<td><p>1 Satu lapisan, tinggi relatif sama · 2 Satu lapisan, tinggi berbeda · 3 Berlapis jelas</p>
+<p>4 Beragam dan bercelah · 5 Sangat beragam</p></td>
+</tr>
+<tr>
+<td><strong>Kebakaran</strong></td>
+<td>1 Tidak ada · 2 Baru (bekas di lantai hutan) · 3 Lama (bekas di batang)</td>
+</tr>
+<tr>
+<td><strong>Gangguan</strong></td>
+<td>1 Tidak ada · 2 Pembangunan jalan · 3 Penebangan · 4 Perladangan berpindah · 5 Hama dan penyakit · 6 Lainnya (tulis)</td>
+</tr>
+</tbody>
+</table>
+
+## Tabel T8 – Titik ukur DBH pada kondisi khusus
+
+| **Kondisi batang** | **Titik ukur** |
+|----|----|
+| **Normal, bulat** | 1,3 m dari permukaan tanah |
+| **Tanah miring** | 1,3 m dari permukaan tanah di sisi atas lereng |
+| **Pohon miring** | 1,3 m diukur sepanjang batang pada sisi arah miring (sisi bawah) |
+| **Batang cacat atau menggembung pada 1,3 m** | Bagian batang normal terdekat di atas cacat |
+| **Banir atau akar tunjang lebih rendah daripada 1,3 m** | Tetap pada 1,3 m |
+| **Banir atau akar tunjang lebih tinggi daripada 1,3 m** | 20 cm di atas batas banir atau akar tunjang |
+| **Banir terlalu tinggi untuk dijangkau** | Teknik dua tiang: dua tiang lurus diapitkan sejajar pada titik ukur, orang ketiga memastikan keduanya lurus dan sejajar, lalu jarak antartiang dicatat sebagai diameter |
+| **Bercabang pada atau di atas 1,3 m** | Satu pohon, diukur pada 1,3 m di bawah percabangan |
+| **Bercabang di bawah 1,3 m** | Setiap batang diukur pada 1,3 m sebagai pohon terpisah (label ...-01a, ...-01b) |
+| **Pohon tumbang yang masih hidup** | Dihitung sebagai pohon hidup; ukur 1,3 m dari pangkal batang |
+| **Liana pada titik ukur** | Jangan potong liana. Selipkan pita diameter di belakang liana; bila liana terlalu besar atau menempel, ukur dengan sisi belakang pita secara visual |
