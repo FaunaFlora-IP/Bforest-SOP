@@ -1,0 +1,169 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - downloads/**
+    - "!downloads/*.pptx"
+    - "!downloads/Word Document*"
+  render:
+    - index.qmd
+    - id/**/*.qmd
+    - en/**/*.qmd
+
+website:
+  title: "B-FOREST SOP"
+  search: true
+  navbar:
+    background: primary
+    left:
+      - text: "Keselamatan"
+        icon: shield-check
+        menu:
+          - text: "ESS-001 Keselamatan kerja dan APD"
+            href: id/safety/ess-001.qmd
+          - text: "ESS-002 Pupuk alami"
+            href: id/safety/ess-002.qmd
+          - text: "ESS-003 Pengelolaan sampah dan polibag"
+            href: id/safety/ess-003.qmd
+      - text: "Persemaian"
+        icon: flower1
+        menu:
+          - text: "INFRA-001 Pembangunan persemaian dan pondok kerja"
+            href: id/nursery/infra-001.qmd
+          - text: "NURSERY-001 Penyiapan media tanam dan polibag"
+            href: id/nursery/nursery-001.qmd
+          - text: "NURSERY-002 Pengadaan dan penerimaan bibit"
+            href: id/nursery/nursery-002.qmd
+          - text: "NURSERY-003 Penaburan benih di bedeng tabur"
+            href: id/nursery/nursery-003.qmd
+          - text: "NURSERY-004 Pengambilan dan pemulihan bibit cabutan"
+            href: id/nursery/nursery-004.qmd
+          - text: "NURSERY-005 Pemeliharaan dan pengerasan bibit"
+            href: id/nursery/nursery-005.qmd
+          - text: "NURSERY-006 Pemantauan bibit, stok dan pencatatan"
+            href: id/nursery/nursery-006.qmd
+          - text: "NURSERY-007 Pengangkutan dan pengiriman bibit"
+            href: id/nursery/nursery-007.qmd
+      - text: "Restorasi"
+        icon: tree
+        menu:
+          - text: "RESTORE-001 Pemilihan lokasi penanaman"
+            href: id/restoration/restore-001.qmd
+          - text: "RESTORE-002 Penanaman"
+            href: id/restoration/restore-002.qmd
+          - text: "RESTORE-003 Pemeliharaan, pemantauan dan penyulaman"
+            href: id/restoration/restore-003.qmd
+      - text: "Biodiversitas"
+        icon: binoculars
+        menu:
+          - text: "BIO-SMART-001 Patroli SMART"
+            href: id/biodiversity/bio-smart-001.qmd
+          - text: "BIO-CT-001 Pemasangan kamera intai"
+            href: id/biodiversity/bio-ct-001.qmd
+          - text: "BIO-PAM-001 Pemantauan akustik pasif"
+            href: id/biodiversity/bio-pam-001.qmd
+          - text: "BIO-PSP-001 Pemantauan vegetasi plot contoh permanen (PSP)"
+            href: id/biodiversity/bio-psp-001.qmd
+      - text: "Lampiran"
+        icon: files
+        menu:
+          - text: "Tabel"
+            href: id/appendix/tables.qmd
+          - text: "Formulir"
+            href: id/appendix/forms.qmd
+          - text: "Rujukan"
+            href: id/appendix/references.qmd
+  page-footer:
+    border: true
+    left: "© 2026 Fauna & Flora's Indonesia Programme · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    center: "SOP v2.0 · 18 November 2026"
+    right: "Built with [Quarto](https://quarto.org) · [Source on GitHub](https://github.com/FaunaFlora-IP/Bforest-SOP)"
+  sidebar:
+    - id: id-safety
+      title: "Keselamatan"
+      style: floating
+      contents:
+        - id/safety/ess-001.qmd
+        - id/safety/ess-002.qmd
+        - id/safety/ess-003.qmd
+    - id: id-nursery
+      title: "Persemaian"
+      style: floating
+      contents:
+        - id/nursery/infra-001.qmd
+        - id/nursery/nursery-001.qmd
+        - id/nursery/nursery-002.qmd
+        - id/nursery/nursery-003.qmd
+        - id/nursery/nursery-004.qmd
+        - id/nursery/nursery-005.qmd
+        - id/nursery/nursery-006.qmd
+        - id/nursery/nursery-007.qmd
+    - id: id-restoration
+      title: "Restorasi"
+      style: floating
+      contents:
+        - id/restoration/restore-001.qmd
+        - id/restoration/restore-002.qmd
+        - id/restoration/restore-003.qmd
+    - id: id-biodiversity
+      title: "Biodiversitas"
+      style: floating
+      contents:
+        - id/biodiversity/bio-smart-001.qmd
+        - id/biodiversity/bio-ct-001.qmd
+        - id/biodiversity/bio-pam-001.qmd
+        - id/biodiversity/bio-psp-001.qmd
+    - id: id-appendix
+      title: "Lampiran"
+      style: floating
+      contents:
+        - id/appendix/tables.qmd
+        - id/appendix/forms.qmd
+        - id/appendix/references.qmd
+    - id: en-safety
+      title: "Safety"
+      style: floating
+      contents:
+        - en/safety/ess-001.qmd
+        - en/safety/ess-002.qmd
+        - en/safety/ess-003.qmd
+    - id: en-nursery
+      title: "Nursery"
+      style: floating
+      contents:
+        - en/nursery/infra-001.qmd
+        - en/nursery/nursery-001.qmd
+        - en/nursery/nursery-002.qmd
+        - en/nursery/nursery-003.qmd
+        - en/nursery/nursery-004.qmd
+        - en/nursery/nursery-005.qmd
+        - en/nursery/nursery-006.qmd
+        - en/nursery/nursery-007.qmd
+    - id: en-restoration
+      title: "Restoration"
+      style: floating
+      contents:
+        - en/restoration/restore-001.qmd
+        - en/restoration/restore-002.qmd
+        - en/restoration/restore-003.qmd
+    - id: en-biodiversity
+      title: "Biodiversity"
+      style: floating
+      contents:
+        - en/biodiversity/bio-smart-001.qmd
+        - en/biodiversity/bio-ct-001.qmd
+        - en/biodiversity/bio-pam-001.qmd
+        - en/biodiversity/bio-psp-001.qmd
+    - id: en-appendix
+      title: "Appendices"
+      style: floating
+      contents:
+        - en/appendix/tables.qmd
+        - en/appendix/forms.qmd
+        - en/appendix/references.qmd
+
+format:
+  html:
+    theme: [flatly, styles.scss]
+    toc: true
+    include-after-body: lang.html
