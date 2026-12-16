@@ -19,5 +19,5 @@ Standard operating procedures for restoration and biodiversity monitoring · Ver
 :::
 
 ::: {.tab-hint}
-<i class="bi bi-file-earmark-word"></i> Download the full SOP document (Word): [Bahasa Indonesia](../downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_ID_v2.0.docx) · [English](../downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_EN_v2.0.docx)
+<i class="bi bi-file-earmark-word"></i> Download the full SOP document (Word): [Bahasa Indonesia](https://github.com/FaunaFlora-IP/Bforest-SOP/raw/main/downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_ID_v2.0.docx) · [English](https://github.com/FaunaFlora-IP/Bforest-SOP/raw/main/downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_EN_v2.0.docx)
 :::

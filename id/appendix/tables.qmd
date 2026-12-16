@@ -6,7 +6,7 @@ lang: id
 ## Tabel T1 – Daftar prioritas jenis tanam 
 
 ::: {.download-note}
-**Versi 2.0** · berlaku 18 November 2026. Unduh tabel: [Versi cetak (kertas)]({{< var t1-print >}}) · [Lembar Excel]({{< var t1-excel >}})
+**Versi 2.0** · berlaku 18 November 2026. Unduh tabel: [Lembar Excel]({{< var t1-excel >}})
 :::
 
 | **Nama lokal** | **Nama ilmiah** | **Kategori\*** | **Famili** | **IUCN** |

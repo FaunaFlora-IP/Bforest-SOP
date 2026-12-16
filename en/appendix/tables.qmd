@@ -6,7 +6,7 @@ lang: en
 ## Table T1 – Priority list of planting species
 
 ::: download-note
-**Version 2.0** · effective 18 November 2026. Download the table: [Print version (paper)]({{< var t1-print >}}) · [Excel sheet]({{< var t1-excel >}})
+**Version 2.0** · effective 18 November 2026. Download the table: [Excel sheet]({{< var t1-excel >}})
 :::
 
 +--------------------+-----------------------------+----------------+------------------+-------------+
