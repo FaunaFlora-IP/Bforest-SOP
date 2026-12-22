@@ -39,17 +39,6 @@ Version 2.0, effective 18 November 2026. The Indonesian text is the master versi
 This site is part of the **B-FOREST Information System**. The SOPs set out how field data are collected; the B-FOREST
 dashboard (R Shiny) receives, checks and displays those data. The dashboard's **Guidance** link opens this site.
 
-
-| Field work | What reaches the dashboard |
-|---|---|
-| Nursery | Purchase order, Forms 01, 02a and 02b |
-| Planting and monitoring | Forms 03 and 04, fixed photo points, planting-block maps |
-| Biodiversity | Camera-trap data, SMART patrol exports, acoustic results |
-| Paper records | Scanned field forms |
-
-When a form or a procedure changes here, check that the dashboard's upload templates and checks still match it.
-The dashboard is maintained in a separate repository.
-
 ## Repository structure
 
 ```text
