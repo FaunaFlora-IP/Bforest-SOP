@@ -20,7 +20,6 @@ Version 2.0, effective 18 November 2026. The Indonesian text is the master versi
 - [Repository structure](#repository-structure)
 - [Build the site](#build-the-site)
 - [Updating the SOPs](#updating-the-sops)
-- [Contributing](#contributing)
 - [Citation](#citation)
 - [Licence](#licence)
 
