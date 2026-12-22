@@ -76,11 +76,6 @@ The live site is hosted on [Posit Connect Cloud](https://connect.posit.cloud).
 3. Update the Word documents and forms in `downloads/`.
 4. Run `quarto render`, check both languages, then publish.
 
-## Contributing
-
-Corrections and suggestions from field teams and partners are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and
-[CONTRIBUTORS.md](CONTRIBUTORS.md).
-
 ## Citation
 
 > Fauna & Flora's Indonesia Programme (2026). *B-FOREST SOP: Restoration and Biodiversity Monitoring (The Batang Asai
