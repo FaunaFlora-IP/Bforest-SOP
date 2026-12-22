@@ -82,11 +82,3 @@ The live site is hosted on [Posit Connect Cloud](https://connect.posit.cloud).
 > Forest Restoration)*. Version 2.0. https://github.com/FaunaFlora-IP/Bforest-SOP
 
 Citation metadata is in [CITATION.cff](CITATION.cff).
-
-## Licence
-
-© 2026 Fauna & Flora's Indonesia Programme.
-
-The text, tables and blank forms are licensed under
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-Logos, photographs and third-party figures are **not** covered. See [LICENSE](LICENSE).
