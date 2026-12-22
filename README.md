@@ -10,7 +10,7 @@ Restoration (B-FOREST)**, Jambi, Sumatra.
 
 **Read online:** [English](https://faunaflora-ip-bforest-sop.share.connect.posit.cloud/en/) · [Bahasa Indonesia](https://faunaflora-ip-bforest-sop.share.connect.posit.cloud/)
 
-Version 2.0, effective 18 November 2026. The English text is the master version; the Indonesian text follows it.
+Version 2.0, effective 18 November 2026. The Indonesian text is the master version; the English text follows it.
 
 ## Contents
 
@@ -57,18 +57,6 @@ flowchart LR
 
 When a form or a procedure changes here, check that the dashboard's upload templates and checks still match it.
 The dashboard is maintained in a separate repository.
-
-## Downloads
-
-| File | Content |
-|---|---|
-| [SOP, English (Word)](https://github.com/FaunaFlora-IP/Bforest-SOP/raw/main/downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_EN_v2.0.docx) | Full document |
-| [SOP, Bahasa Indonesia (Word)](https://github.com/FaunaFlora-IP/Bforest-SOP/raw/main/downloads/B-FOREST_SOP_Restoration_Biodiversity_Monitoring_ID_v2.0.docx) | Full document |
-| [All forms, print (PDF)](https://github.com/FaunaFlora-IP/Bforest-SOP/raw/main/downloads/All_Forms_Print.pdf) | Paper forms for the field |
-| [All forms, Excel (ZIP)](https://github.com/FaunaFlora-IP/Bforest-SOP/raw/main/downloads/All_Forms_Excel.zip) | Data entry sheets |
-| [Priority species list (Excel)](https://github.com/FaunaFlora-IP/Bforest-SOP/raw/main/downloads/restoration_splist.xlsx) | Table T1 |
-
-Single forms are listed in the Forms appendix on the site. The field forms are in Indonesian.
 
 ## Repository structure
 
