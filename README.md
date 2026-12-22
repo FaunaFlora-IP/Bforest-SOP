@@ -39,14 +39,6 @@ Version 2.0, effective 18 November 2026. The Indonesian text is the master versi
 This site is part of the **B-FOREST Information System**. The SOPs set out how field data are collected; the B-FOREST
 dashboard (R Shiny) receives, checks and displays those data. The dashboard's **Guidance** link opens this site.
 
-```mermaid
-flowchart LR
-  A["SOPs and field forms<br/>(this repository)"] --> B["Field teams collect data"]
-  B --> C["Upload to the dashboard"]
-  C --> D["Admin review"]
-  D -->|approved| E["B-FOREST dashboard"]
-  E -. Guidance link .-> A
-```
 
 | Field work | What reaches the dashboard |
 |---|---|
